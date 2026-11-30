@@ -4368,5 +4368,291 @@
   "note": "大分県出身のノエルが冬の大分を紹介。Noel Ch.で毎週金曜18時公開：11/27 グルメ編、12/4 アクティビティ編、12/11 絶景編、12/18 温泉編。カボスを持った浴衣姿のアクリルスタンドが観光地に設置され、写真撮影ができる（設置期間は県サイトで確認を）。等身大アクリルスタンドも県内で近日公開予定。",
   "tags": [],
   "firstSeen": "2026-11-26"
+ },
+ {
+  "id": "c_gundam_pb_acsta_vol1",
+  "title": "ガンダム×ホロライブプロダクション アクリルスタンド各種・くるスタ vol.2（プレミアムバンダイ）",
+  "members": [
+   "白上フブキ",
+   "さくらみこ",
+   "星街すいせい",
+   "宝鐘マリン",
+   "博衣こより",
+   "輪堂千速",
+   "大空スバル",
+   "兎田ぺこら",
+   "角巻わため",
+   "森カリオペ",
+   "IRyS",
+   "轟はじめ"
+  ],
+  "category": "collab",
+  "channel": "online",
+  "origin": "licensed",
+  "sale": "予約販売",
+  "start": "2026-11-27",
+  "end": "2026-12-06",
+  "periodText": "予約受付 2026/11/27 12:00 〜 2026/12/06 23:00",
+  "venues": [],
+  "price": "¥1,100〜¥2,860",
+  "ship": "2027年1〜2月発送予定",
+  "shop": "プレミアムバンダイ",
+  "url": "https://www.inside-games.jp/article/2026/11/27/191627.html",
+  "source": "インサイド 2026-11-27 記事（プレミアムバンダイの商品を紹介）",
+  "note": "つながるアクリルスタンド（パイロットスーツ／ぬいアーマーVer.）各1,100円、アクリルスタンド MSイラスト 各1,540円、ビッグアクリルスタンド 各2,750〜2,860円、アクリルロゴディスプレイEX 1,650円、くるスタ（回転アクリルスタンド）vol.2 全6種 各1,980円（スバル・ぺこら・わため・カリオペ・IRyS・はじめ）。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_gundam_converge_hololive01",
+  "title": "FW GUNDAM CONVERGE CORE ホロライブコラボセット01（フリーダム【博衣こよりVer.】＆プロヴィデンス【角巻わためVer.】）",
+  "members": [
+   "博衣こより",
+   "角巻わため"
+  ],
+  "category": "figure",
+  "channel": "online",
+  "origin": "licensed",
+  "sale": "予約販売（プレミアムバンダイ限定）",
+  "start": "2026-11-30",
+  "end": "",
+  "periodText": "予約受付 2026/11/30 13:00 〜（締切は商品ページで確認）",
+  "venues": [],
+  "price": "¥6,996",
+  "ship": "2027年5月お届け予定",
+  "shop": "プレミアムバンダイ",
+  "url": "https://www.inside-games.jp/article/2026/11/29/191765.html",
+  "source": "インサイド 2026-11-29 記事（バンダイ キャンディ スタッフBLOGの発表を紹介）",
+  "note": "全高約55mmの高密度フィギュア2体セット。こより・わためのイメージカラーで彩色。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "ev_lamy_1st_live",
+  "title": "雪花ラミィ 1st LIVE “Promesse de neige” Supported By 明利酒類",
+  "members": [
+   "雪花ラミィ",
+   "桃鈴ねね",
+   "獅白ぼたん",
+   "尾丸ポルカ"
+  ],
+  "category": "event",
+  "channel": "venue",
+  "origin": "licensed",
+  "kind": "event",
+  "sale": "ライブ（チケット制・SPWN／ZAIKOで配信あり）",
+  "start": "2027-02-26",
+  "end": "2027-02-26",
+  "venues": [
+   {
+    "pref": "東京都",
+    "place": "東京ガーデンシアター",
+    "date": "2/26"
+   }
+  ],
+  "price": "SS席 ¥13,400／S席 ¥10,800／A席 ¥8,800",
+  "ship": "",
+  "shop": "カバー",
+  "url": "https://promesse-de-neige.hololivepro.com/",
+  "source": "PR TIMES 2026-11-29 発表（カバー）",
+  "note": "ゲスト：桃鈴ねね・獅白ぼたん・尾丸ポルカ。開場17:00／開演18:00。現地チケット1次先行（抽選）は12/6 23:59まで、2次先行は12/18〜1/4。ライブグッズは公式ショップ側の掲載を参照。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_lamy_sake_birthday",
+  "title": "雪花ラミィ × 明利酒類「大吟醸 雪夜月 生誕搾り」",
+  "members": [
+   "雪花ラミィ"
+  ],
+  "category": "collab",
+  "channel": "online",
+  "origin": "licensed",
+  "release": true,
+  "sale": "一般販売",
+  "start": "2026-12-04",
+  "end": "",
+  "periodText": "販売開始 2026/12/04 17:00",
+  "venues": [],
+  "price": "720ml ¥6,800／1.8L ¥12,800",
+  "ship": "",
+  "shop": "明利酒類オンラインショップ",
+  "url": "https://prtimes.jp/main/html/rd/p/000000079.000025633.html",
+  "source": "PR TIMES 2026-11-30 発表（明利酒類）",
+  "note": "ラミィの誕生日11/15に搾った今回限りの日本酒（ラミィの日本酒づくりプロジェクト Season7）。ラベルは肋兵器氏の描き下ろし、シリーズ初の木箱入り。お酒なので20歳以上のみ購入可。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_regloss_niwanoyu",
+  "title": "ReGLOSS × 豊島園 庭の湯 コラボ（コラボ入館券・描き下ろしグッズ・監修メニュー）",
+  "members": [
+   "音乃瀬奏",
+   "一条莉々華",
+   "儒烏風亭らでん",
+   "轟はじめ"
+  ],
+  "category": "collab",
+  "channel": "venue",
+  "origin": "licensed",
+  "sale": "コラボイベント（施設内販売）",
+  "start": "2026-12-18",
+  "end": "2027-01-17",
+  "venues": [
+   {
+    "pref": "東京都",
+    "place": "豊島園 庭の湯（練馬区）",
+    "date": "12/18〜1/17"
+   }
+  ],
+  "price": "コラボ入館券 通常入館料＋¥1,100（手ぬぐい1枚付き）／グッズ：アクリルスタンド 各¥1,760、缶バッジ ランダム¥550、お守り 各¥1,100、絵馬 各¥2,200 ほか",
+  "ship": "",
+  "shop": "豊島園 庭の湯",
+  "url": "https://collabo-cafe.com/events/collabo/hololive-event-regloss-toshimaen-niwanoyu-2026-2027/",
+  "source": "コラボカフェ 2026-11-27 記事",
+  "note": "新年の和装の描き下ろし。手ぬぐいは全4種ランダム（1回の入館で最大3枚まで追加購入可）。4人監修のフード・ドリンクにコースター（全8種ランダム）、ドリンクにはストローチャーム付き。グッズ・特典は数量限定。",
+  "tags": [
+   "購入特典"
+  ],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_suisei_dattebokuwa",
+  "title": "星街すいせい メジャーデビューシングル『だって僕は』完全生産限定盤（CD2枚＋ネックレス）",
+  "members": [
+   "星街すいせい"
+  ],
+  "category": "other",
+  "channel": "both",
+  "origin": "licensed",
+  "release": true,
+  "sale": "CD発売（完全生産限定盤）",
+  "start": "2026-12-09",
+  "end": "",
+  "venues": [],
+  "price": "¥7,500",
+  "ship": "",
+  "shop": "CDショップ・通販各社",
+  "url": "https://animeanime.jp/article/2026/11/25/105063.html",
+  "source": "アニメ！アニメ！ 2026-11-25 記事／PR TIMES（エクシング）2026-11-25",
+  "note": "TAKU INOUE プロデュース、「Stellar Stellar」のアンサーソング。同日からデジタル配信も。発売記念「星街すいせい×JOYSOUNDコラボキャンペーン」（12/9 11:00〜1/31）：対象店舗でキョクナビJOYSOUNDから星街すいせいの曲を歌うと待ち受け画像がもらえ、Wチャンスでサイン入りポスターなどが当たる。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "ev_suisei_tuki_bansankai",
+  "title": "tuki. × 星街すいせい 対バンライブ「星降る晩餐会」",
+  "members": [
+   "星街すいせい"
+  ],
+  "category": "event",
+  "channel": "venue",
+  "origin": "licensed",
+  "kind": "event",
+  "sale": "ライブ（チケット制）",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "venues": [
+   {
+    "pref": "神奈川県",
+    "place": "Kアリーナ横浜",
+    "date": "12/20"
+   }
+  ],
+  "price": "S指定席 ¥13,200／指定席 ¥9,900",
+  "ship": "",
+  "shop": "",
+  "url": "https://kai-you.net/article/96394",
+  "source": "KAI-YOU 2026-08-30 記事",
+  "note": "一夜限りの対バンライブ。開場16:00／開演17:30。チケットの最新状況は特設サイトで確認を。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "ev_mgo_allegro",
+  "title": "Midnight Grand Orchestra 2nd LIVE「Project: Allegro」（星街すいせい × TAKU INOUE）",
+  "members": [
+   "星街すいせい"
+  ],
+  "category": "event",
+  "channel": "venue",
+  "origin": "licensed",
+  "kind": "event",
+  "sale": "ライブ（チケット制・スタンディング）",
+  "start": "2027-02-11",
+  "end": "2027-02-11",
+  "venues": [
+   {
+    "pref": "千葉県",
+    "place": "幕張メッセ 国際展示場4-6ホール",
+    "date": "2/11"
+   }
+  ],
+  "price": "スタンディング ¥11,000",
+  "ship": "",
+  "shop": "",
+  "url": "https://midnight-grand-orchestra.jp/project-allegro/",
+  "source": "Midnight Grand Orchestra 特設サイト／BARKS 2026-03-24 記事",
+  "note": "開場15:30／開演17:00。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_miko_miruhako",
+  "title": "さくらみこ 2nd Live “Blooming Parade!!” JOYSOUND「みるハコ」配信（限定グッズ付きチケットあり）",
+  "members": [
+   "さくらみこ"
+  ],
+  "category": "collab",
+  "channel": "both",
+  "origin": "licensed",
+  "sale": "カラオケルームでのライブ映像配信（視聴チケット制）",
+  "start": "2026-11-30",
+  "end": "2027-01-11",
+  "periodText": "配信 2026/11/30 11:00 〜 2027/01/11 23:59（チケット販売も1/11まで）",
+  "venues": [
+   {
+    "pref": "全国各地",
+    "place": "JOYSOUND X1／MAX GO 導入のカラオケルーム",
+    "date": "11/30〜1/11"
+   }
+  ],
+  "price": "視聴チケット ¥2,000／グッズ付き ¥3,000〜¥6,500（別途室料・グッズ送料）",
+  "ship": "グッズは2027年4月末以降に順次発送",
+  "shop": "JOYSOUND みるハコ",
+  "url": "https://miruhaco.jp/archives/item2/827889/",
+  "source": "PR TIMES（エクシング）2026-10-29 発表",
+  "note": "グッズ付きチケット：アクリルコースター（3,000円）、アクリルキーホルダー（3,500円）、アクリルジオラマ（4,000円）、3点セット（6,500円）。視聴の様子をXに投稿するキャンペーン、ソロ曲歌唱キャンペーンでサイン入りグッズが当たる。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
+ },
+ {
+  "id": "c_takarakuji_jumbo2026",
+  "title": "ホロライブ開運まつり 〜年末ジャンボ2026篇〜（宝くじ公式サイト購入キャンペーン）",
+  "members": [
+   "さくらみこ",
+   "白上フブキ",
+   "宝鐘マリン",
+   "角巻わため",
+   "尾丸ポルカ",
+   "雪花ラミィ",
+   "儒烏風亭らでん"
+  ],
+  "category": "campaign",
+  "channel": "online",
+  "origin": "licensed",
+  "sale": "購入キャンペーン（抽選）",
+  "start": "2026-11-24",
+  "end": "2026-12-25",
+  "periodText": "2026/11/24 00:00 〜 2026/12/25 23:59",
+  "venues": [],
+  "price": "",
+  "ship": "",
+  "shop": "宝くじ公式サイト",
+  "url": "https://www.takarakuji-official.jp/",
+  "source": "宝くじ公式サイト キャンペーン一覧（2026-11-30 確認）",
+  "note": "宝くじ公式サイトで年末ジャンボ・年末ジャンボミニを合計3,000円以上購入してエントリー（3,000円ごとに1口）。賞品はあやふぶみ1st Live特別席ご招待（40名）、描き下ろしアクリルスタンド（160名）、オリジナルホロライブカードセット（2,000名）。エントリーした人全員に壁紙。宝くじは20歳以上（未成年は購入不可）。",
+  "tags": [],
+  "firstSeen": "2026-11-30"
  }
 ]
