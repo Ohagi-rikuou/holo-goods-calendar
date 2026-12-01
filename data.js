@@ -4654,7 +4654,10 @@ window.HOLO_GOODS = {
   {
    "id": "p_popup_fukuoka",
    "title": "hololive production official pop up shop in FUKUOKA",
-   "members": [],
+   "members": [
+    "白銀ノエル",
+    "儒烏風亭らでん"
+   ],
    "category": "event",
    "channel": "venue",
    "origin": "licensed",
@@ -4664,18 +4667,23 @@ window.HOLO_GOODS = {
    "venues": [
     {
      "pref": "福岡県",
-     "place": "会場は特設ページで発表予定",
-     "date": "12/11〜12/20"
+     "place": "博多マルイ 7F イベントスペース（福岡市博多区）",
+     "date": "12/11〜12/20 10:00〜19:00"
     }
    ],
    "ship": "",
-   "price": "会場で確認",
+   "price": "¥440〜¥4,400（アクリルスタンド 各¥1,760、ガジェットポーチ 各¥3,300 ほか）",
    "shop": "hololive production official pop up shop",
-   "url": "https://prtimes.jp/main/html/rd/p/000001265.000030268.html",
-   "source": "PR TIMES 2026-09-11 発表（hololive production official pop up shop）",
-   "note": "描き下ろしバスガイド衣装の新商品。会期後に事後販売を行う場合あり。",
-   "tags": [],
-   "firstSeen": "2026-09-11"
+   "url": "https://collabo-cafe.com/events/collabo/hololive-bus-guide-popup-shop-fukuoka-hakata-marui-2026/",
+   "source": "コラボカフェ 2026-11-30 記事（公式特設ページの発表を紹介）／PR TIMES 2026-09-11 発表（カバー）",
+   "note": "描き下ろしバスガイド衣装の新商品（参加11名）。福岡の地域限定グッズは白銀ノエル・儒烏風亭らでん（ペナント、ステッカー、ミニキャラのダイカットクッション・ラバーコースター）。購入特典（先着）：2,200円ごとにチケット風ブックマーカー、5,500円ごとにミニフラッグ、7,700円以上でビニールショッパー。混雑時は整理券配布あり（博多マルイ公式Xで案内）。会期後に事後販売を行う場合あり。",
+   "tags": [
+    "会場限定",
+    "購入特典"
+   ],
+   "firstSeen": "2026-09-11",
+   "changed": "2026-12-01",
+   "changeNote": "会場・地域限定メンバー・グッズが決定"
   },
   {
    "id": "p_popup_osaka",
@@ -7330,6 +7338,102 @@ window.HOLO_GOODS = {
    "note": "宝くじ公式サイトで年末ジャンボ・年末ジャンボミニを合計3,000円以上購入してエントリー（3,000円ごとに1口）。賞品はあやふぶみ1st Live特別席ご招待（40名）、描き下ろしアクリルスタンド（160名）、オリジナルホロライブカードセット（2,000名）。エントリーした人全員に壁紙。宝くじは20歳以上（未成年は購入不可）。",
    "tags": [],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "w_fumocolle_hololive_en",
+   "title": "Fumo Collection × hololive ゲーミングデバイス（森カリオペ・古石ビジュー）",
+   "members": [
+    "森カリオペ",
+    "古石ビジュー"
+   ],
+   "category": "collab",
+   "channel": "online",
+   "origin": "licensed",
+   "sale": "期間限定予約販売",
+   "start": "2026-11-30",
+   "end": "2027-01-04",
+   "periodText": "予約受付 2026/11/30 〜 2027/01/04（日本時間）",
+   "venues": [],
+   "price": "",
+   "ship": "",
+   "shop": "ふもっふのおみせ（Fumo Collection）",
+   "url": "https://www.fumo-collection.com/pages/hololive-en",
+   "source": "ホロライブ公式サイト（英語版）ニュース 2026-12-01 発表",
+   "note": "ラピッドトリガー対応キーボード（JIS／ANSI）、描き下ろしミニキャラのキーキャップセット、ゲーミングマウス、マウスパッド（2XL・プレイマットサイズCXL）、ガラスマウスパッド。予約期間中の購入で1点ごとにタレントのメッセージカード1枚。",
+   "tags": [
+    "海外",
+    "購入特典"
+   ],
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "c_regloss_karatetsu",
+   "title": "ReGLOSS × カラオケの鉄人（コンセプトルーム・コラボドリンク・描き下ろしグッズ）",
+   "members": [
+    "音乃瀬奏",
+    "一条莉々華",
+    "儒烏風亭らでん",
+    "轟はじめ"
+   ],
+   "category": "collab",
+   "channel": "both",
+   "origin": "licensed",
+   "sale": "コラボルーム（予約制）・店頭グッズ販売／後日アニメイト通販",
+   "start": "2026-11-26",
+   "end": "2027-01-29",
+   "periodText": "前半 2026/11/26 〜 12/27、後半 2026/12/29 〜 2027/01/29（通販 2027/01/22 11:00 〜 02/14 23:59）",
+   "venues": [
+    {
+     "pref": "東京都",
+     "place": "カラオケの鉄人 池袋東口店・渋谷道玄坂店・秋葉原電気街店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "大阪府",
+     "place": "カラオケの鉄人 大阪なんば店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "京都府",
+     "place": "カラオケの鉄人 京都河原町店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "愛知県",
+     "place": "カラオケの鉄人 名古屋名駅店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "福岡県",
+     "place": "カラオケの鉄人 福岡天神店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "北海道",
+     "place": "カラオケの鉄人 札幌すすきの店",
+     "date": "11/26〜12/27"
+    },
+    {
+     "pref": "愛媛県",
+     "place": "カラオケの鉄人 松山銀天街店",
+     "date": "12/1〜12/27"
+    },
+    {
+     "pref": "新潟県",
+     "place": "カラオケの鉄人 新潟万代シティ店",
+     "date": "12/1〜12/27"
+    }
+   ],
+   "price": "コンセプトルーム 1人1枠（2時間）¥2,200",
+   "ship": "",
+   "shop": "カラオケの鉄人",
+   "url": "https://www.karatetsu.com/animegame/regloss.shtml",
+   "source": "カラオケの鉄人 公式コラボページ（2026-12-01 確認）",
+   "note": "制服＆アルバイト風衣装の描き下ろし。ノベルティ付きコラボドリンク（テイクアウト可）とオリジナルグッズを販売。グッズはカラオケを利用しなくても購入可。後半の開催店舗・内容は公式ページで確認を。",
+   "tags": [
+    "購入特典"
+   ],
+   "firstSeen": "2026-12-01"
   }
  ]
 };
