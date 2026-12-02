@@ -1985,11 +1985,14 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_shiorinovella",
   "source": "公式ショップ 商品ページ（2026-12-02 確認）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-10-27",
-  "soldOut": true,
-  "changed": "2026-10-28",
-  "changeNote": "SOLD OUT"
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "resumedAt": "2026-12-02",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_isakiriona_hololivefriendswithu",
@@ -5095,10 +5098,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_fuwawaabyssgard",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-10-27",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_hololivefriendswithu_nerissaravencroft",
@@ -5118,10 +5126,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_nerissaravencroft",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-06-10",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_shirakamifubuki_hololivefriendswithu_paradedressoutfit",
@@ -5141,10 +5154,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/shirakamifubuki_hololivefriendswithu_paradedressoutfit",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-06-10",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_hololivefriendswithu_ookamimio",
@@ -5569,10 +5587,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/gigimurin_hololivefriendswithu",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-01-15",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_ceciliaimmergreen_hololivefriendswithu",
@@ -5969,10 +5992,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/tokoyamitowa_hololivefriendswithu_underworlduniformoutfit",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2025-07-17",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_ookamimio_hololivefriendswithu_hoodieoutfit",
@@ -5992,10 +6020,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/ookamimio_hololivefriendswithu_hoodieoutfit",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2025-07-17",
   "watch": true,
-  "soldOut": true
+  "soldOut": true,
+  "restockSince": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定"
  },
  {
   "id": "s_azki_hololivefriendswithu_dress",
@@ -6015,10 +6048,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/azki_hololivefriendswithu_dress",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2025-07-17",
   "watch": true,
-  "soldOut": true
+  "resumedAt": "2026-12-02",
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_laplusdarknesss_hololivefriendswithu_casualoutfit",
@@ -9413,13 +9451,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_hakosbaelz",
   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2024-04-25",
   "watch": true,
-  "soldOut": true,
-  "soldOutSince": "2026-11-24",
-  "changed": "2026-11-24",
-  "changeNote": "SOLD OUT"
+  "changed": "2026-12-02",
+  "changeNote": "再入荷予定",
+  "resumedAt": "2026-12-02",
+  "restockSince": "2026-12-02"
  },
  {
   "id": "s_hololivefriendswithu_ceresfauna",

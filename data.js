@@ -2762,6 +2762,34 @@ window.HOLO_GOODS = {
    "firstSeen": "2026-10-02"
   },
   {
+   "id": "s_hololivefriendswithu_shiorinovella",
+   "title": "hololive friends with u シオリ・ノヴェラ",
+   "members": [
+    "シオリ・ノヴェラ"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "在庫商品（決済確認後10営業日以内に発送）",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_shiorinovella",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-10-27",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "resumedAt": "2026-12-02",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
    "id": "s_hololive_secretspace_novembercalendar",
    "title": "ホロライブ 日常ささやき「密室」ボイス 11月カレンダーブロマイド",
    "members": [
@@ -2830,6 +2858,93 @@ window.HOLO_GOODS = {
    "firstSeen": "2026-08-02"
   },
   {
+   "id": "s_hololivefriendswithu_fuwawaabyssgard",
+   "title": "hololive friends with u フワワ・アビスガード",
+   "members": [
+    "フワワ・アビスガード"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_fuwawaabyssgard",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-10-27",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
+   "id": "s_hololivefriendswithu_nerissaravencroft",
+   "title": "hololive friends with u ネリッサ・レイヴンクロフト",
+   "members": [
+    "ネリッサ・レイヴンクロフト"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_nerissaravencroft",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-06-10",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
+   "id": "s_shirakamifubuki_hololivefriendswithu_paradedressoutfit",
+   "title": "hololive friends with u 白上フブキ 洋風衣装",
+   "members": [
+    "白上フブキ"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/shirakamifubuki_hololivefriendswithu_paradedressoutfit",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-06-10",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
    "id": "s_hololivefriendswithu_otonosekanade",
    "title": "hololive friends with u 音乃瀬奏",
    "members": [
@@ -2855,6 +2970,122 @@ window.HOLO_GOODS = {
    "changed": "2026-12-01",
    "changeNote": "SOLD OUT",
    "status": "soldout"
+  },
+  {
+   "id": "s_gigimurin_hololivefriendswithu",
+   "title": "hololive friends with u ジジ・ムリン",
+   "members": [
+    "ジジ・ムリン"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/gigimurin_hololivefriendswithu",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-01-15",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
+   "id": "s_tokoyamitowa_hololivefriendswithu_underworlduniformoutfit",
+   "title": "hololive friends with u 常闇トワ 魔界制服衣装",
+   "members": [
+    "常闇トワ"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/tokoyamitowa_hololivefriendswithu_underworlduniformoutfit",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2025-07-17",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
+  },
+  {
+   "id": "s_ookamimio_hololivefriendswithu_hoodieoutfit",
+   "title": "hololive friends with u 大神ミオ パーカー衣装",
+   "members": [
+    "大神ミオ"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/ookamimio_hololivefriendswithu_hoodieoutfit",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2025-07-17",
+   "watch": true,
+   "soldOut": true,
+   "restockSince": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "status": "restock"
+  },
+  {
+   "id": "s_azki_hololivefriendswithu_dress",
+   "title": "hololive friends with u AZKi ドレス衣装",
+   "members": [
+    "AZKi"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-02",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥3,740",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/azki_hololivefriendswithu_dress",
+   "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2025-07-17",
+   "watch": true,
+   "resumedAt": "2026-12-02",
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
   },
   {
    "id": "s_hololivefriends_poutique_food",
@@ -2948,7 +3179,7 @@ window.HOLO_GOODS = {
    "channel": "online",
    "origin": "shop",
    "sale": "在庫販売",
-   "start": "2026-11-24",
+   "start": "2026-12-02",
    "end": "",
    "periodText": "",
    "ship": "",
@@ -2956,14 +3187,16 @@ window.HOLO_GOODS = {
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_hakosbaelz",
    "source": "公式ショップ 商品ページ（2026-12-02 確認・自動取得）",
-   "tags": [],
+   "tags": [
+    "再入荷予定"
+   ],
    "firstSeen": "2024-04-25",
    "watch": true,
-   "soldOut": true,
-   "soldOutSince": "2026-11-24",
-   "changed": "2026-11-24",
-   "changeNote": "SOLD OUT",
-   "status": "soldout"
+   "changed": "2026-12-02",
+   "changeNote": "再入荷予定",
+   "resumedAt": "2026-12-02",
+   "restockSince": "2026-12-02",
+   "status": "resumed"
   },
   {
    "id": "w_raden_zuoying",
