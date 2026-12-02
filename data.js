@@ -615,7 +615,8 @@ window.HOLO_GOODS = {
    "aliases": [
     "Mori Calliope",
     "Calli",
-    "カリ"
+    "カリ",
+    "モリ・カリオペ"
    ]
   },
   {
@@ -927,7 +928,9 @@ window.HOLO_GOODS = {
    "gens": [
     "アソビ★まわり隊！"
    ],
-   "aliases": []
+   "aliases": [
+    "Achichi Mela"
+   ]
   },
   {
    "id": "宙科そぴあ",
@@ -937,7 +940,9 @@ window.HOLO_GOODS = {
    "gens": [
     "アソビ★まわり隊！"
    ],
-   "aliases": []
+   "aliases": [
+    "Sorashina Sopia"
+   ]
   },
   {
    "id": "鈴鳴つづり",
@@ -947,7 +952,9 @@ window.HOLO_GOODS = {
    "gens": [
     "アソビ★まわり隊！"
    ],
-   "aliases": []
+   "aliases": [
+    "Suzuna Tsuzuri"
+   ]
   },
   {
    "id": "百灯キョーコ",
@@ -957,7 +964,9 @@ window.HOLO_GOODS = {
    "gens": [
     "アソビ★まわり隊！"
    ],
-   "aliases": []
+   "aliases": [
+    "Hyakuto Kyoko"
+   ]
   },
   {
    "id": "リージス・アルテア",

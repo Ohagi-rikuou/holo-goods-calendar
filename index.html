@@ -125,6 +125,11 @@ button, input, select { font: inherit; color: inherit; }
 
 .testbanner { display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 8px; border: 1px dashed var(--warn); color: var(--warn); background: color-mix(in srgb, var(--warn) 8%, var(--surface)); font-size: 13px; font-weight: 500; }
 .testbanner b { font-family: var(--f-num); letter-spacing: .08em; }
+.sharebanner { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 14px; border-radius: 8px; border: 1.5px solid var(--star); background: color-mix(in srgb, var(--star) 10%, var(--surface)); font-size: 13px; }
+.sharebanner .sb-title { font-weight: 700; }
+.sharebanner .reset { height: 32px; }
+.sharebanner .note-sm, .sharemsg { color: var(--muted); font-size: 12px; }
+.sharemsg:empty { display: none; }
 
 /* ---------- summary ---------- */
 .summary { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -471,6 +476,7 @@ dl.spec .vn small { color: var(--muted); }
   </header>
 
   <div class="testbanner" id="testBanner" hidden><b>TEST</b><span>テストデータを表示しています。商品名・日程・価格・会場は架空で、実際の販売情報ではありません。</span></div>
+  <div class="sharebanner" id="shareBanner" role="status" hidden></div>
 
   <section class="summary" id="summary" aria-label="件数"></section>
 
@@ -525,6 +531,7 @@ dl.spec .vn small { color: var(--muted); }
       </label>
       <label class="check" for="hideEnded"><input type="checkbox" id="hideEnded">終了分を隠す</label>
       <label class="check" for="oshiOnly"><input type="checkbox" id="oshiOnly">★推しのみ</label>
+      <button type="button" class="reset" id="shareBtn" title="選んだメンバー（★推しのみがオンなら推し）とグッズ／イベントの切り替えを、リンクで開けるようにします">🔗 この絞り込みを共有</button><span class="sharemsg" id="shareMsg" aria-live="polite"></span>
       <label class="check" for="wantOnly"><input type="checkbox" id="wantOnly">♡気になるのみ</label>
       <label class="check" for="hideBought"><input type="checkbox" id="hideBought">✓購入済みを隠す</label>
       <label class="check" for="showOpen"><input type="checkbox" id="showOpen">終了日未定の商品も表示 <span class="note-sm" id="openCount"></span></label>
@@ -685,8 +692,28 @@ dl.spec .vn small { color: var(--muted); }
     };
     FILTER_SETS.forEach(n => { if (Array.isArray(saved[n])) saved[n].filter(known[n]).forEach(k => st[n].add(k)); });
   })();
+  /* 共有リンク：?m=名前,名前（メンバーで絞り込み）／?oshi=名前,名前（同じ絞り込み＋推し登録の案内）／?kind=goods|event
+     名前は正式名・読み・別名（英語名・愛称）のどれでもよい。リンクで開いた表示は端末に保存せず、保存済みの推しや絞り込みも書き換えない */
+  const SHARE = (function parseShare() {
+    let p; try { p = new URLSearchParams(location.search); } catch (e) { return null; }
+    const listOf = k => (p.get(k) || '').split(/[,、，]/).map(x => x.trim()).filter(Boolean).slice(0, 60);
+    const oshiNames = listOf('oshi'), raw = [...listOf('m'), ...oshiNames];
+    const kind = ['goods', 'event'].includes(p.get('kind')) ? p.get('kind') : '';
+    if (!raw.length && !kind) return null;
+    const find = x => { const n = norm(x); return n ? members.find(m => [m.id, m.name, m.kana, ...(m.aliases || [])].some(v => v && norm(v) === n)) : null; };
+    const ids = [], missing = [];
+    raw.forEach(x => { const m = find(x); if (m) { if (!ids.includes(m.id)) ids.push(m.id); } else if (!missing.includes(x)) missing.push(x); });
+    return { ids, missing, kind, asOshi: oshiNames.length > 0 };
+  })();
+  if (SHARE) {
+    FILTER_SETS.forEach(n => st[n].clear());
+    SHARE.ids.forEach(id => st.members.add(id));
+    st.oshiOnly = false; st.wantOnly = false;
+    if (SHARE.kind) st.kind = SHARE.kind;
+  }
   let lastSavedFilters = '';
   function saveFilters() {
+    if (SHARE) return;   // 共有リンクで開いている間は、端末に保存した絞り込みを書き換えない
     const o = {}; FILTER_SETS.forEach(n => { o[n] = [...st[n]]; });
     const j = JSON.stringify(o);
     if (j !== lastSavedFilters) { lastSavedFilters = j; store.set('filters', o); }
@@ -961,9 +988,39 @@ dl.spec .vn small { color: var(--muted); }
     renderSel();
     const list = visibleItems();
     renderSummary(list);
+    renderShareBanner();
     renderBoard(list);
     $('openCount').textContent = `（${items.filter(it => it.openEnd && !it.release && !it.status && !it.regularNew).length}件）`;
     $('startDate').value = ymd(st.viewStart);
+  }
+
+  function renderShareBanner() {
+    const el = $('shareBanner');
+    if (!SHARE) { el.hidden = true; return; }
+    const names = SHARE.ids.map(id => memberById.get(id)).filter(Boolean).map(nameWithMark);
+    const notYet = SHARE.ids.filter(id => !st.oshi.has(id));
+    const kindLabel = SHARE.kind === 'goods' ? 'グッズのみ' : SHARE.kind === 'event' ? 'イベントのみ' : '';
+    el.innerHTML = `<span class="sb-title">🔗 共有リンクの表示中${names.length ? '：' + esc(names.join('・')) : ''}${kindLabel ? `（${kindLabel}）` : ''}</span>`
+      + (SHARE.missing.length ? `<span class="note-sm">見つからなかった名前：${esc(SHARE.missing.join('、'))}</span>` : '')
+      + (notYet.length ? `<button type="button" class="reset" data-share-save>★この${notYet.length}人を推しに登録</button>`
+        : (SHARE.ids.length ? '<span class="note-sm">★推しに登録済み</span>' : ''))
+      + `<button type="button" class="reset" data-share-exit>ふだんの表示に戻す</button>`
+      + `<span class="note-sm">この表示の絞り込みは端末に保存されません</span>`;
+    el.hidden = false;
+  }
+  function shareUrl() {
+    const useOshi = st.oshiOnly && st.oshi.size > 0;
+    const ids = useOshi ? [...st.oshi] : [...st.members];
+    if (!ids.length && st.kind === 'all') return '';
+    const u = new URL(location.href); u.search = ''; u.hash = '';
+    if (ids.length) u.searchParams.set(useOshi ? 'oshi' : 'm', ids.join(','));
+    if (st.kind !== 'all') u.searchParams.set('kind', st.kind);
+    return u.toString();
+  }
+  let shareMsgTimer = 0;
+  function shareMsg(text) {
+    $('shareMsg').textContent = text;
+    clearTimeout(shareMsgTimer); shareMsgTimer = setTimeout(() => { $('shareMsg').textContent = ''; }, 6000);
   }
 
   /* ---------- shared detail text ---------- */
@@ -1146,6 +1203,23 @@ dl.spec .vn small { color: var(--muted); }
   $('hideBought').addEventListener('change', e => { st.hideBought = e.target.checked; store.set('hideBought', st.hideBought); panelChanged(); });
   $('orChips').addEventListener('click', e => { const b = e.target.closest('[data-or]'); if (!b) return; toggleIn(st.origins, b.dataset.or); renderOrChips(); panelChanged(); });
   $('resetBtn').addEventListener('click', resetFilters);
+  $('shareBanner').addEventListener('click', e => {
+    if (e.target.closest('[data-share-save]')) {
+      SHARE.ids.forEach(id => st.oshi.add(id)); store.set('oshi', [...st.oshi]);
+      renderAllChips(); render(); return;
+    }
+    if (e.target.closest('[data-share-exit]')) { location.replace(location.pathname); }
+  });
+  $('shareBtn').addEventListener('click', async () => {
+    const url = shareUrl();
+    if (!url) { shareMsg('メンバーを選ぶか、★推しのみをオンにすると共有できます'); return; }
+    if (navigator.share) {
+      try { await navigator.share({ title: document.title, url }); return; }
+      catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); shareMsg('リンクをコピーしました'); }
+    catch (e) { shareMsg(url); }
+  });
 
   /* 条件パネル：最初は開いておく。中で選んだものは「この条件で表示する」を押したとき（または閉じたとき）にまとめてカレンダーへ反映 */
   let pending = false;
