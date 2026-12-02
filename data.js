@@ -84,7 +84,13 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Tokino Sora",
-    "そらちゃん"
+    "そらちゃん",
+    "Sora-chan",
+    "そーだちゃん",
+    "Soda-chan",
+    "時乃そら",
+    "時乃空",
+    "Sorachi"
    ]
   },
   {
@@ -97,7 +103,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Roboco",
-    "ロボ子"
+    "ロボ子",
+    "ロボ子先輩",
+    "Roboco Senpai",
+    "Roboco-san"
    ]
   },
   {
@@ -109,7 +118,13 @@ window.HOLO_GOODS = {
     "0期生"
    ],
    "aliases": [
-    "あずき"
+    "あずき",
+    "あずちゃん",
+    "Azu-chan",
+    "あずきち",
+    "Azukichi",
+    "あずあず",
+    "AzuAzu"
    ]
   },
   {
@@ -123,7 +138,12 @@ window.HOLO_GOODS = {
    "aliases": [
     "Sakura Miko",
     "みこち",
-    "エリート"
+    "エリート",
+    "Mikochi",
+    "エリート巫女",
+    "Elite Miko",
+    "みこみこ",
+    "MikoMiko"
    ]
   },
   {
@@ -136,7 +156,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Hoshimachi Suisei",
-    "すいちゃん"
+    "すいちゃん",
+    "Sui-chan",
+    "すいすい",
+    "Suisui"
    ]
   },
   {
@@ -149,7 +172,11 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Aki Rosenthal",
-    "アキロゼ"
+    "アキロゼ",
+    "アキちゃん",
+    "Aki-chan",
+    "ムキロゼ",
+    "MukiRose"
    ]
   },
   {
@@ -163,7 +190,10 @@ window.HOLO_GOODS = {
    "aliases": [
     "Akai Haato",
     "Haachama",
-    "はあちゃま"
+    "はあちゃま",
+    "はあと様",
+    "Haato-sama",
+    "Haatochama"
    ]
   },
   {
@@ -177,7 +207,16 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Shirakami Fubuki",
-    "フブちゃん"
+    "フブちゃん",
+    "Fubu-chan",
+    "フブキング",
+    "Fubuking",
+    "Fox Burger King",
+    "Waifriend",
+    "Foobs",
+    "Scatman",
+    "黒上フブキ",
+    "Kurokami Fubuki"
    ]
   },
   {
@@ -190,7 +229,8 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Natsuiro Matsuri",
-    "まつりちゃん"
+    "まつりちゃん",
+    "Matsuri-chan"
    ]
   },
   {
@@ -203,7 +243,8 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Nakiri Ayame",
-    "お嬢"
+    "お嬢",
+    "あやめちゃん"
    ]
   },
   {
@@ -216,7 +257,12 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Yuzuki Choco",
-    "ちょこ先生"
+    "ちょこ先生",
+    "Choco-sensei",
+    "ちよこ",
+    "Chiyoko",
+    "Sexy Dynamite Body",
+    "Choco-sen"
    ]
   },
   {
@@ -229,7 +275,16 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Oozora Subaru",
-    "スバルちゃん"
+    "スバルちゃん",
+    "すばう",
+    "Subau",
+    "スーくん",
+    "しゅば",
+    "Shuba",
+    "スバルドダック",
+    "Subaru Duck",
+    "Barusu",
+    "Subarun"
    ]
   },
   {
@@ -243,7 +298,16 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Minato Aqua",
-    "あくたん"
+    "あくたん",
+    "Akutan",
+    "あてぃし",
+    "Ateishi",
+    "Ateshi",
+    "あくあマジ天使",
+    "Aqua Maji Tenshi",
+    "大天使あくあ",
+    "Dai Tenshi Aqua",
+    "Baqua"
    ]
   },
   {
@@ -256,7 +320,20 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Ookami Mio",
-    "ミオしゃ"
+    "ミオしゃ",
+    "Miosha",
+    "みおーん",
+    "ミオママ",
+    "Mio Mama",
+    "ミオちゃん",
+    "畜神ミオ",
+    "畜神さん",
+    "畜ミオ",
+    "ちいミオ",
+    "ビッグゴッドミオーン",
+    "Big God Mioon",
+    "ミォーン",
+    "蓄ミオ"
    ]
   },
   {
@@ -269,7 +346,9 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Nekomata Okayu",
-    "おかゆん"
+    "おかゆん",
+    "Okayun",
+    "Okazu"
    ]
   },
   {
@@ -282,7 +361,13 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Inugami Korone",
-    "ころさん"
+    "ころさん",
+    "Koro-san",
+    "ころねさん",
+    "Korone-san",
+    "God Dog",
+    "こぉね",
+    "Ko'one"
    ]
   },
   {
@@ -296,7 +381,9 @@ window.HOLO_GOODS = {
    "aliases": [
     "Usada Pekora",
     "ぺこちゃん",
-    "ぺこーら"
+    "ぺこーら",
+    "Peko-chan",
+    "うーぺー"
    ]
   },
   {
@@ -308,7 +395,14 @@ window.HOLO_GOODS = {
     "3期生"
    ],
    "aliases": [
-    "Shiranui Flare"
+    "Shiranui Flare",
+    "ふーたん",
+    "Fu-tan",
+    "Fuu-tan",
+    "フレアちゃん",
+    "Flare-chan",
+    "ふーちゃん",
+    "Nee-san"
    ]
   },
   {
@@ -321,7 +415,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Shirogane Noel",
-    "団長"
+    "団長",
+    "Danchou",
+    "ノエちゃん",
+    "Noe-chan"
    ]
   },
   {
@@ -334,7 +431,12 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Houshou Marine",
-    "船長"
+    "船長",
+    "Senchou",
+    "マリリン",
+    "Maririn",
+    "マーちゃん",
+    "Maa-chan"
    ]
   },
   {
@@ -347,7 +449,13 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Tsunomaki Watame",
-    "わためぇ"
+    "わためぇ",
+    "Watamee",
+    "わたおじ",
+    "Wataojii",
+    "Old man Watame",
+    "わたメロン",
+    "Watamelon"
    ]
   },
   {
@@ -360,7 +468,9 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Tokoyami Towa",
-    "トワ様"
+    "トワ様",
+    "Towa-sama",
+    "Towa-kun"
    ]
   },
   {
@@ -373,7 +483,13 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Himemori Luna",
-    "ルーナ姫"
+    "ルーナ姫",
+    "Luna-hime",
+    "ルーナたん",
+    "Luna-tan",
+    "んなたん",
+    "Nnatan",
+    "Aka-chan"
    ]
   },
   {
@@ -385,7 +501,11 @@ window.HOLO_GOODS = {
     "5期生"
    ],
    "aliases": [
-    "Yukihana Lamy"
+    "Yukihana Lamy",
+    "ワミィ",
+    "Nyamy",
+    "ラミィママ",
+    "Lamy-mama"
    ]
   },
   {
@@ -398,7 +518,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Momosuzu Nene",
-    "ねねち"
+    "ねねち",
+    "ねねね",
+    "Nenechi",
+    "タオリン"
    ]
   },
   {
@@ -411,7 +534,8 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Shishiro Botan",
-    "ししろん"
+    "ししろん",
+    "Shishiron"
    ]
   },
   {
@@ -424,7 +548,11 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Omaru Polka",
-    "座長"
+    "座長",
+    "おまるん",
+    "ポルポル",
+    "Omarun",
+    "POLMAO"
    ]
   },
   {
@@ -439,7 +567,8 @@ window.HOLO_GOODS = {
     "La+ Darknesss",
     "Laplus",
     "ラプ様",
-    "ラプちゃん"
+    "ラプちゃん",
+    "Lapu-chan"
    ]
   },
   {
@@ -452,7 +581,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Takane Lui",
-    "ルイ姉"
+    "ルイ姉",
+    "ルイルイ",
+    "Lui-nee",
+    "Luilui"
    ]
   },
   {
@@ -466,7 +598,8 @@ window.HOLO_GOODS = {
    "aliases": [
     "Hakui Koyori",
     "こよ",
-    "こよちゃん"
+    "こよちゃん",
+    "こよりん"
    ]
   },
   {
@@ -479,7 +612,10 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Kazama Iroha",
-    "ござる"
+    "ござる",
+    "ござるちゃん",
+    "Iroha-dono",
+    "Gozaru"
    ]
   },
   {
@@ -492,7 +628,8 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Sakamata Chloe",
-    "さかまた"
+    "さかまた",
+    "クロたん"
    ]
   },
   {
@@ -504,7 +641,11 @@ window.HOLO_GOODS = {
     "AREA15"
    ],
    "aliases": [
-    "Ayunda Risu"
+    "Ayunda Risu",
+    "Tupaisen",
+    "トゥパイセン",
+    "ウォーデン",
+    "Tupaia Splendidula"
    ]
   },
   {
@@ -516,7 +657,14 @@ window.HOLO_GOODS = {
     "AREA15"
    ],
    "aliases": [
-    "Moona Hoshinova"
+    "Moona Hoshinova",
+    "Mamah Moona",
+    "Moonaroh",
+    "Moona-Simpai",
+    "NPC Moona",
+    "Mamank Hoshinov",
+    "Moonya",
+    "Mama Moona"
    ]
   },
   {
@@ -529,7 +677,11 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Airani Iofifteen",
-    "イオフィ"
+    "イオフィ",
+    "Erofi",
+    "エロフィ",
+    "Iomama",
+    "イオママ"
    ]
   },
   {
@@ -541,7 +693,11 @@ window.HOLO_GOODS = {
     "holoro"
    ],
    "aliases": [
-    "Kureiji Ollie"
+    "Kureiji Ollie",
+    "Crazy Ollie",
+    "Sallie",
+    "Kureiji Ozzy",
+    "Ozzy Kureiji"
    ]
   },
   {
@@ -553,7 +709,11 @@ window.HOLO_GOODS = {
     "holoro"
    ],
    "aliases": [
-    "Anya Melfissa"
+    "Anya Melfissa",
+    "Keris",
+    "Arya Melvine",
+    "Chunchunmaru",
+    "Anyanya"
    ]
   },
   {
@@ -565,7 +725,8 @@ window.HOLO_GOODS = {
     "holoro"
    ],
    "aliases": [
-    "Pavolia Reine"
+    "Pavolia Reine",
+    "Weine"
    ]
   },
   {
@@ -577,7 +738,8 @@ window.HOLO_GOODS = {
     "holoh3ro"
    ],
    "aliases": [
-    "Vestia Zeta"
+    "Vestia Zeta",
+    "Agent V.7"
    ]
   },
   {
@@ -589,7 +751,13 @@ window.HOLO_GOODS = {
     "holoh3ro"
    ],
    "aliases": [
-    "Kaela Kovalskia"
+    "Kaela Kovalskia",
+    "カエラ神",
+    "Kaela神",
+    "Grandmaela",
+    "Goriela",
+    "Omela",
+    "Kaelala"
    ]
   },
   {
@@ -601,7 +769,13 @@ window.HOLO_GOODS = {
     "holoh3ro"
    ],
    "aliases": [
-    "Kobo Kanaeru"
+    "Kobo Kanaeru",
+    "Kobo Tempest",
+    "Princess Kobo",
+    "Kobocil",
+    "Kobra",
+    "Animasi Biru Ngeyel",
+    "Hantu Biru"
    ]
   },
   {
@@ -616,7 +790,11 @@ window.HOLO_GOODS = {
     "Mori Calliope",
     "Calli",
     "カリ",
-    "モリ・カリオペ"
+    "モリ・カリオペ",
+    "カリちゃん",
+    "Calliope Mori",
+    "森美声",
+    "Mori Cantaloupe"
    ]
   },
   {
@@ -628,7 +806,10 @@ window.HOLO_GOODS = {
     "Myth"
    ],
    "aliases": [
-    "Takanashi Kiara"
+    "Takanashi Kiara",
+    "Kiwawa",
+    "Frogiwawa",
+    "Kiara Takanashi"
    ]
   },
   {
@@ -642,7 +823,9 @@ window.HOLO_GOODS = {
    "aliases": [
     "Ninomae Inanis",
     "Ina",
-    "イナ"
+    "イナ",
+    "イナちゃん",
+    "Ina'nis Ninomae"
    ]
   },
   {
@@ -655,7 +838,9 @@ window.HOLO_GOODS = {
     "Promise"
    ],
    "aliases": [
-    "アイリス"
+    "アイリス",
+    "YabaIRyS",
+    "SeisoRyS"
    ]
   },
   {
@@ -668,7 +853,10 @@ window.HOLO_GOODS = {
     "Promise"
    ],
    "aliases": [
-    "Ouro Kronii"
+    "Ouro Kronii",
+    "Kronini",
+    "Kronii Ouro",
+    "Ouro Krono"
    ]
   },
   {
@@ -682,7 +870,12 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Hakos Baelz",
-    "Bae"
+    "Bae",
+    "ベーちゃん",
+    "ハコ太郎",
+    "はこたろ",
+    "Hakotaro",
+    "Baelz Hakos"
    ]
   },
   {
@@ -694,7 +887,8 @@ window.HOLO_GOODS = {
     "Advent"
    ],
    "aliases": [
-    "Shiori Novella"
+    "Shiori Novella",
+    "シオリン"
    ]
   },
   {
@@ -706,7 +900,13 @@ window.HOLO_GOODS = {
     "Advent"
    ],
    "aliases": [
-    "Koseki Bijou"
+    "Koseki Bijou",
+    "Biboo",
+    "ビブー",
+    "Beejoe",
+    "Beebs",
+    "Oobib",
+    "Bijou Koseki"
    ]
   },
   {
@@ -718,7 +918,13 @@ window.HOLO_GOODS = {
     "Advent"
    ],
    "aliases": [
-    "Nerissa Ravencroft"
+    "Nerissa Ravencroft",
+    "Nessie",
+    "Reese",
+    "Nerizzler",
+    "NeRIZZa",
+    "The Demon of Soup",
+    "Nori-chan"
    ]
   },
   {
@@ -732,7 +938,11 @@ window.HOLO_GOODS = {
    "aliases": [
     "Fuwawa Abyssgard",
     "FUWAMOCO",
-    "フワモコ"
+    "フワモコ",
+    "Fuwa-chan",
+    "Fuwalter",
+    "Fuwanee",
+    "Abyssgard Fuwawa"
    ]
   },
   {
@@ -746,7 +956,11 @@ window.HOLO_GOODS = {
    "aliases": [
     "Mococo Abyssgard",
     "FUWAMOCO",
-    "フワモコ"
+    "フワモコ",
+    "Moco-chan",
+    "Mogojyan",
+    "Mogogo",
+    "Mococoœ"
    ]
   },
   {
@@ -759,7 +973,11 @@ window.HOLO_GOODS = {
    ],
    "aliases": [
     "Elizabeth Rose Bloodflame",
-    "ERB"
+    "ERB",
+    "Lizzie",
+    "Eli-chan",
+    "Uncle ERB",
+    "Liz Bloodflame"
    ]
   },
   {
@@ -771,7 +989,8 @@ window.HOLO_GOODS = {
     "Justice"
    ],
    "aliases": [
-    "Gigi Murin"
+    "Gigi Murin",
+    "GeeGee"
    ]
   },
   {
@@ -783,7 +1002,9 @@ window.HOLO_GOODS = {
     "Justice"
    ],
    "aliases": [
-    "Cecilia Immergreen"
+    "Cecilia Immergreen",
+    "Cécile Immergrün",
+    "Licilia"
    ]
   },
   {
@@ -795,7 +1016,10 @@ window.HOLO_GOODS = {
     "Justice"
    ],
    "aliases": [
-    "Raora Panthera"
+    "Raora Panthera",
+    "Big Pink Cat",
+    "PONthera",
+    "Waowa"
    ]
   },
   {
@@ -807,7 +1031,14 @@ window.HOLO_GOODS = {
     "ReGLOSS"
    ],
    "aliases": [
-    "Otonose Kanade"
+    "Otonose Kanade",
+    "かなちゃん",
+    "音ちゃん",
+    "なでちゃん",
+    "月曜日ちゃん♪",
+    "Kanaduy",
+    "Monday-chan",
+    "Kanaday"
    ]
   },
   {
@@ -819,7 +1050,9 @@ window.HOLO_GOODS = {
     "ReGLOSS"
    ],
    "aliases": [
-    "Ichijou Ririka"
+    "Ichijou Ririka",
+    "りりーか",
+    "りりかちゃん"
    ]
   },
   {
@@ -831,7 +1064,10 @@ window.HOLO_GOODS = {
     "ReGLOSS"
    ],
    "aliases": [
-    "Juufuutei Raden"
+    "Juufuutei Raden",
+    "らでんちゃん",
+    "らでん様",
+    "Juufutei Raden"
    ]
   },
   {
@@ -857,7 +1093,10 @@ window.HOLO_GOODS = {
     "卒業生"
    ],
    "aliases": [
-    "Hiodoshi Ao"
+    "Hiodoshi Ao",
+    "青くん",
+    "青くゆ",
+    "青たん"
    ]
   },
   {
@@ -869,7 +1108,9 @@ window.HOLO_GOODS = {
     "FLOW GLOW"
    ],
    "aliases": [
-    "Isaki Riona"
+    "Isaki Riona",
+    "りおーな",
+    "りっちゃん"
    ]
   },
   {
@@ -881,7 +1122,8 @@ window.HOLO_GOODS = {
     "FLOW GLOW"
    ],
    "aliases": [
-    "Koganei Niko"
+    "Koganei Niko",
+    "ニコたん"
    ]
   },
   {
@@ -893,7 +1135,10 @@ window.HOLO_GOODS = {
     "FLOW GLOW"
    ],
    "aliases": [
-    "Mizumiya Su"
+    "Mizumiya Su",
+    "すうちゃん",
+    "しゅぴ",
+    "枢ちゃん"
    ]
   },
   {
@@ -905,7 +1150,8 @@ window.HOLO_GOODS = {
     "FLOW GLOW"
    ],
    "aliases": [
-    "Rindo Chihaya"
+    "Rindo Chihaya",
+    "ちはちゃん"
    ]
   },
   {
@@ -917,7 +1163,9 @@ window.HOLO_GOODS = {
     "FLOW GLOW"
    ],
    "aliases": [
-    "Kikirara Vivi"
+    "Kikirara Vivi",
+    "ヴィヴィちゃん",
+    "ヴィヴィたん"
    ]
   },
   {
@@ -929,7 +1177,11 @@ window.HOLO_GOODS = {
     "アソビ★まわり隊！"
    ],
    "aliases": [
-    "Achichi Mela"
+    "Achichi Mela",
+    "ノジャ",
+    "めらちゃん",
+    "めらさん",
+    "わしちゃん"
    ]
   },
   {
@@ -941,7 +1193,10 @@ window.HOLO_GOODS = {
     "アソビ★まわり隊！"
    ],
    "aliases": [
-    "Sorashina Sopia"
+    "Sorashina Sopia",
+    "ありえんスマート",
+    "そぴそぴー",
+    "脳筋博士"
    ]
   },
   {
@@ -953,7 +1208,9 @@ window.HOLO_GOODS = {
     "アソビ★まわり隊！"
    ],
    "aliases": [
-    "Suzuna Tsuzuri"
+    "Suzuna Tsuzuri",
+    "ツズリング",
+    "大PON"
    ]
   },
   {
@@ -965,7 +1222,8 @@ window.HOLO_GOODS = {
     "アソビ★まわり隊！"
    ],
    "aliases": [
-    "Hyakuto Kyoko"
+    "Hyakuto Kyoko",
+    "キョーコたん"
    ]
   },
   {
