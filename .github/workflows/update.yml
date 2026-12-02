@@ -4,7 +4,9 @@ name: 自動更新・公開
 
 on:
   schedule:
-    - cron: '7 15 * * *'   # 毎日 0:07 ごろ（日本時間）。GitHubの混雑で数十分遅れることがあります
+    # GitHubの混雑で予約実行が遅れたり飛ばされたりするため、1日2回動かす（変化がなければ何もしない）
+    - cron: '7 15 * * *'   # 毎日 0:07 ごろ（日本時間）
+    - cron: '37 21 * * *'  # 毎日 6:37 ごろ（日本時間）。0:07 の分が動かなかったときの予備
   workflow_dispatch:        # Actions 画面の「Run workflow」で手動実行
   push:
     branches: [main]
