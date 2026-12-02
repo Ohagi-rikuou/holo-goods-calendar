@@ -1,21 +1,35 @@
 [
  {
-  "firstSeen": "2026-12-01",
-  "source": "ホロライブ公式サイト 英語版ニュース（海外の展開）",
-  "title": "“Fumo Collection × hololive” Gaming Peripheral Lineup Featuring Koseki Bijou and Mori Calliope Announced",
-  "url": "https://hololive.hololivepro.com/en/news/20261201-01-250/",
-  "date": "2026-12-01",
+  "firstSeen": "2026-12-02",
+  "source": "ホロライビュアーズ",
+  "title": "雪花ラミィ初ソロライブ”Promesse de neige”チケット申込ガイド｜1次先行は12/6まで・エンドロール掲載のやり方・配信情報【東京ガーデンシアター2027年2月】",
+  "url": "https://holoviewers.net/lamy-1st-live-promesse-de-neige/",
+  "date": "Tue, 01 Dec 2026 11:23:05"
+ },
+ {
+  "firstSeen": "2026-12-02",
+  "source": "インサイド",
+  "title": "『ホロじゃん』初の期間限定イベントでクリスマス衣装の兎田ぺこら・綺々羅々ヴィヴィらが登場！ラプ様や船長の“袖”が強いとも話題のホロライブ麻雀ゲー",
+  "url": "https://www.inside-games.jp/article/2026/12/01/191922.html",
+  "date": "2026-12-01T11:20:03Z",
   "similar": {
-   "id": "s_holoreve_no3",
-   "title": "holoRêve collection no.3",
+   "id": "a_FIGURE_208058",
+   "title": "ねんどろいど ホロライブプロダクション 兎田ぺこら",
    "score": 0.45
   }
  },
  {
-  "firstSeen": "2026-12-01",
-  "source": "コラボカフェ（ホロライブの記事一覧）",
-  "title": "ホロライブ ポップアップショップ in 博多マルイ 12月11日開催!",
-  "url": "https://collabo-cafe.com/events/collabo/hololive-bus-guide-popup-shop-fukuoka-hakata-marui-2026/",
-  "date": "2026-11-30"
+  "firstSeen": "2026-12-02",
+  "source": "インサイド",
+  "title": "キタサンブラックやオルフェーヴルら名馬が輝くホロカードに！「サラブレッドホースコレクション」第5弾はジョッキーの金色箔押しサインにも注目",
+  "url": "https://www.inside-games.jp/article/2026/12/01/191903.html",
+  "date": "2026-12-01T08:25:03Z"
+ },
+ {
+  "firstSeen": "2026-12-02",
+  "source": "PR TIMES（キーワード：ホロライブ）",
+  "title": "『まものダンジョン＋』がホロライブ「AZKi」とコラボ！「ときのそら」も再登場！友達招待を受けると「… 18時間前",
+  "url": "https://prtimes.jp/main/html/rd/p/000000008.000192605.html",
+  "date": ""
  }
 ]
