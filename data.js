@@ -8037,6 +8037,112 @@ window.HOLO_GOODS = {
     "購入特典"
    ],
    "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "ev_mgo_midnight_mission",
+   "title": "Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」（星街すいせい × TAKU INOUE）",
+   "members": [
+    "星街すいせい"
+   ],
+   "category": "event",
+   "channel": "venue",
+   "origin": "licensed",
+   "sale": "ライブ（会場でグッズ販売あり）",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "venues": [
+    {
+     "pref": "千葉県",
+     "place": "LaLa arena TOKYO-BAY",
+     "date": "12/5・12/6"
+    }
+   ],
+   "price": "公式サイトの表記は FREE ADMISSION（入場無料）",
+   "ship": "",
+   "shop": "",
+   "url": "https://midnight-grand-orchestra.jp/midnight-mission-re-ignition/",
+   "source": "Midnight Grand Orchestra 公式サイト（LIVE・GOODS 2026-12-03 掲載）",
+   "note": "公式サイトでは FREE ADMISSION（入場無料）と案内。購入済みチケットは払い戻し（12月中旬以降にメールで案内）。入場方法・グッズの詳細は特設サイトと公式の告知で確認を。会場グッズ：MGO RE:MISSION T-SHIRT・TOWEL・LED BANGLE・TOTE・LUMINOUS RING・STICKER SET・BADGE など。",
+   "tags": [],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "c_mgo_zer0_grav1ty_cd",
+   "title": "Midnight Grand Orchestra「Zer0 Grav1ty」CD（TVアニメ『メラ×デス 死神と僕の異常な恋』OP主題歌）",
+   "members": [
+    "星街すいせい"
+   ],
+   "category": "other",
+   "channel": "both",
+   "origin": "licensed",
+   "release": true,
+   "sale": "CD発売（予約受付中）",
+   "start": "2027-02-10",
+   "end": "",
+   "venues": [],
+   "price": "¥2,200",
+   "ship": "",
+   "shop": "CDショップ・通販各社",
+   "url": "https://midnight-grand-orchestra.jp/media/01/",
+   "source": "Midnight Grand Orchestra 公式サイト（2026-12-02／12-03 掲載）／ホロライブ通信",
+   "note": "品番 TFCC-81222。CDのみの音源（星街すいせい ver.、89sec TV Anime Size）を収録。早期予約特典バンダナ（2026/12/3 18:00〜12/20 23:59 の予約が対象）。店舗ごとの特典あり。アニメは2027/1/5から放送。",
+   "tags": [
+    "予約特典"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "c_comptiq_2027_01",
+   "title": "コンプティーク 2027年1月号（表紙：白銀ノエル＆宝鐘マリン／付録：ポップアップコースターセット）",
+   "members": [
+    "白銀ノエル",
+    "宝鐘マリン"
+   ],
+   "category": "other",
+   "channel": "both",
+   "origin": "licensed",
+   "release": true,
+   "sale": "雑誌発売",
+   "start": "2026-12-10",
+   "end": "",
+   "venues": [],
+   "price": "¥1,200",
+   "ship": "",
+   "shop": "書店・通販各社（KADOKAWA）",
+   "url": "https://hololive-tsuushin.com/holonews/12-10/",
+   "source": "ホロライブ通信 2026-12（コンプティーク公式Xの告知を紹介）",
+   "note": "付録はサンタ衣装の2人のポップアップコースターセット。KADOKAWAの商品ページは 2026-12-04 時点で未確認。",
+   "tags": [],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ev_sora_10th",
+   "title": "ときのそら 10th Anniversary Party（横浜アリーナ 2DAYS）",
+   "members": [
+    "ときのそら"
+   ],
+   "category": "event",
+   "channel": "venue",
+   "origin": "licensed",
+   "kind": "event",
+   "sale": "ライブ（チケット制）",
+   "start": "2027-12-17",
+   "end": "2027-12-18",
+   "venues": [
+    {
+     "pref": "神奈川県",
+     "place": "横浜アリーナ",
+     "date": "12/17・12/18"
+    }
+   ],
+   "price": "未発表",
+   "ship": "",
+   "shop": "",
+   "url": "https://hololive-tsuushin.com/holonews/12-1718/",
+   "source": "ホロライブ通信／tinpanblog 2026-11-08（2026-11-07 の9周年ライブ終演時の発表を紹介）",
+   "note": "チケットや公演の詳細は、2027年春に特設サイト（ときのそらLIVE）と公式SNSで発表予定。ハッシュタグ #そらぱ横アリ。",
+   "tags": [],
+   "firstSeen": "2026-12-04"
   }
  ]
 };
