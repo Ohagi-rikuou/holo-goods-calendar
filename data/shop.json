@@ -1,5 +1,30 @@
 [
  {
+  "id": "s_holosynq_wintercollection",
+  "title": "holoSynQ WINTER COLLECTION",
+  "members": [
+   "水宮枢",
+   "綺々羅々ヴィヴィ",
+   "虎金妃笑虎",
+   "輪堂千速",
+   "響咲リオナ"
+  ],
+  "category": "unit",
+  "channel": "online",
+  "origin": "shop",
+  "sale": "在庫販売",
+  "start": "2026-12-04",
+  "end": "",
+  "periodText": "",
+  "ship": "在庫商品（決済確認後10営業日以内に発送）",
+  "price": "¥1,650〜¥22,000",
+  "shop": "hololive production OFFICIAL SHOP",
+  "url": "https://shop.hololivepro.com/products/holosynq_wintercollection",
+  "source": "公式ショップ 商品ページ（2026-12-04 確認・自動取得）",
+  "tags": [],
+  "firstSeen": "2026-12-04"
+ },
+ {
   "id": "s_hololive_christmasaudiostory_2026",
   "title": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。",
   "members": [
