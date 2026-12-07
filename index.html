@@ -392,6 +392,40 @@ button.stat.s-want.on { border-color: var(--c-birthday); background: color-mix(i
 .legend .sw.hatch { background: repeating-linear-gradient(135deg, var(--dim) 0 3px, transparent 3px 6px); border: 1px dashed var(--dim); }
 .foot { font-size: 12px; color: var(--muted); margin: 0; }
 
+/* ---------- 表示の切り替え（カレンダー／締切順リスト） ---------- */
+.viewbar { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.vsegs { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; background: var(--surface); }
+.vseg { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 0 14px; border: 0; background: transparent; color: var(--muted); font-size: 13px; cursor: pointer; white-space: nowrap; }
+.vseg + .vseg { border-left: 1px solid var(--line); }
+.vseg:hover { color: var(--ink); }
+.vseg[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.viewbar .note-sm:empty { display: none; }
+/* リスト表示のときは、カレンダー用の設定（期間の移動・開始日・並び順・表示期間・日の幅）を隠す */
+.page.is-list #navrow, .page.is-list label[for="startDate"], .page.is-list label[for="sort"], .page.is-list label[for="span"], .page.is-list label[for="zoom"], .page.is-list .board-wrap .legend { display: none !important; }
+
+/* ---------- 締切順リスト ---------- */
+.dlist { padding: 6px 12px 14px; display: grid; gap: 4px; }
+.dl-sec { margin: 10px 0 2px; font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
+.dl-day { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 10px 0 4px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.dl-day b { font-size: 14px; font-weight: 700; }
+.dl-day .left { font-family: var(--f-num); font-size: 12px; font-weight: 600; color: var(--muted); }
+.dl-day.is-soon .left { color: var(--soon); }
+.dl-day.is-today .left { color: var(--today); }
+.dl-day em { font-style: normal; font-size: 12px; color: var(--muted); margin-left: auto; }
+.dl-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 8px; }
+.lcard { display: grid; gap: 4px; align-content: start; min-width: 0; width: 100%; text-align: left; padding: 9px 12px 10px; border-radius: 8px; border: 1px solid var(--line); border-left: 4px solid var(--cat); background: var(--surface); color: var(--ink); cursor: pointer; font: inherit; }
+.lcard:hover { background: var(--surface-2); border-color: color-mix(in srgb, var(--cat) 50%, var(--line)); border-left-color: var(--cat); }
+.lcard .lc-top { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.lcard .lc-ttl { font-size: 13.5px; font-weight: 700; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lcard .lc-ttl .badge { margin-right: 4px; vertical-align: 1px; }
+.lcard .lc-sub { font-size: 12px; color: var(--muted); }
+.lcard .lc-sub b { font-family: var(--f-num); font-weight: 600; color: var(--ink); }
+.lcard .lc-who { font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lcard.is-soon { background: color-mix(in srgb, var(--soon) var(--soon-tint), var(--surface)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--soon) 45%, transparent); }
+.lcard.is-bought .lc-ttl { opacity: .6; }
+.lcard.st-ended, .lcard.st-soldout { opacity: .7; }
+.dlist .empty { position: static; width: auto; }
+
 /* ---------- hover tooltip ---------- */
 .tip { position: fixed; z-index: 30; max-width: 340px; background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 8px; box-shadow: var(--shadow); padding: 10px 12px; font-size: 12px; line-height: 1.5; pointer-events: none; display: grid; gap: 6px; }
 .tip h3 { margin: 0; font-size: 13px; line-height: 1.4; }
@@ -551,8 +585,17 @@ dl.spec .vn small { color: var(--muted); }
   </section>
 
   <section class="board-wrap" aria-label="販売スケジュール">
+    <div class="viewbar" role="group" aria-label="表示の形">
+      <span class="flabel">表示</span>
+      <span class="vsegs">
+        <button type="button" class="vseg" data-view="board" aria-pressed="true">📅 カレンダー</button>
+        <button type="button" class="vseg" data-view="list" aria-pressed="false">☰ 締切順リスト</button>
+      </span>
+      <span class="note-sm" id="viewNote"></span>
+    </div>
     <div class="legend" id="legend" aria-label="帯の見方"></div>
     <div class="board" id="board"></div>
+    <div class="dlist" id="dlist" hidden></div>
   </section>
 
   <p class="foot" id="foot"></p>
@@ -679,6 +722,7 @@ dl.spec .vn small { color: var(--muted); }
     sort: store.get('sort', 'end'),
     span: Number(store.get('span', 61)),
     dayW: Number(store.get('dayW', 24)),
+    view: store.get('view', 'board') === 'list' ? 'list' : 'board',   // board＝カレンダー／list＝締切順リスト
     viewStart: TODAY - 7
   };
   /* 絞り込み（タグ・期生・メンバー・種別・販売方法・販売元）を端末に覚えておき、次に開いたときも同じ状態にする */
@@ -960,6 +1004,61 @@ dl.spec .vn small { color: var(--muted); }
       + `<div class="body"><div class="bg">${bg}</div>${rows}</div></div>`;
   }
 
+  /* ---------- 締切順リスト：締切（終了日）が近い順に、日付ごとにカードで並べる。絞り込み・印・検索はカレンダーと同じものを使う ---------- */
+  function cardHTML(it) {
+    const status = statusOf(it);
+    const sub = CH_SHORT[it.channel] + (it.venues.length ? ` 📍${esc(prefShort(it))}` : '');
+    const who = whoText(it);
+    return `<button type="button" class="lcard st-${status}${status === 'soon' ? ' is-soon' : ''}${markOf(it) === 'bought' ? ' is-bought' : ''}" data-open="${esc(it.id)}" data-tip="${esc(it.id)}" style="--cat:var(--c-${it.cat.key})">`
+      + `<span class="lc-top"><span class="tag">${esc(it.cat.label)}</span><span class="${pillCls(it, status)}">${labelOf(it, status)}</span>${officialBadge(it)}</span>`
+      + `<span class="lc-ttl">${markIcon(it)}${headBadges(it)}${esc(it.title)}</span>`
+      + `<span class="lc-sub"><b>${esc(rangeText(it))}</b>　${sub}</span>`
+      + (who ? `<span class="lc-who">${esc(who)}</span>` : '')
+      + `</button>`;
+  }
+  function renderList(list) {
+    const ended = [], dated = [], undated = [];
+    for (const it of list) {
+      if (statusOf(it) === 'ended') ended.push(it);
+      else if (it.openEnd || it.status) undated.push(it);   // 発売日だけのもの・終了日未定・在庫のお知らせ
+      else dated.push(it);
+    }
+    dated.sort((a, b) => a.e - b.e || a.s - b.s);
+    undated.sort((a, b) => ((a.s < TODAY) - (b.s < TODAY)) || a.s - b.s);   // これから発売・登場するものを先に
+    ended.sort((a, b) => b.e - a.e);
+    let html = '';
+    if (!list.length) {
+      html = `<div class="empty"><div>条件に合うものがありません。</div><button type="button" class="reset" data-reset>条件をクリア</button></div>`;
+    }
+    if (dated.length) {
+      html += `<div class="dl-sec">締切（終了日）が近い順</div>`;
+      let i = 0;
+      while (i < dated.length) {
+        const e = dated[i].e;
+        let j = i; while (j < dated.length && dated[j].e === e) j++;
+        const left = e - TODAY;
+        const leftTxt = left === 0 ? '今日まで' : left === 1 ? '明日まで' : `あと${left}日`;
+        html += `<div class="dl-day${left === 0 ? ' is-today' : left <= 3 ? ' is-soon' : ''}"><b>${md(e).replace('/', '月')}日（${WD[dt(e).getUTCDay()]}）まで</b><span class="left">${leftTxt}</span><em>${j - i}件</em></div>`
+          + `<div class="dl-cards">${dated.slice(i, j).map(cardHTML).join('')}</div>`;
+        i = j;
+      }
+    }
+    if (undated.length) {
+      html += `<div class="dl-sec">締切のないもの（発売日・登場日、終了日未定、在庫のお知らせ）　${undated.length}件</div><div class="dl-cards">${undated.map(cardHTML).join('')}</div>`;
+    }
+    if (ended.length) {
+      html += `<div class="dl-sec">終了したもの　${ended.length}件</div><div class="dl-cards">${ended.map(cardHTML).join('')}</div>`;
+    }
+    $('dlist').innerHTML = html;
+  }
+  function syncView() {
+    const isList = st.view === 'list';
+    document.querySelectorAll('.vseg').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === st.view)));
+    $('board').hidden = isList; $('dlist').hidden = !isList;
+    document.querySelector('.page').classList.toggle('is-list', isList);
+    $('viewNote').textContent = isList ? '絞り込み・検索はそのまま使えます（並び順・期間の設定はカレンダー用）' : '';
+  }
+
   function renderSummary(list) {
     const c = { open: 0, soon: 0, upcoming: 0, ended: 0, soldout: 0, restock: 0, resumed: 0 };
     visibleItems(true).forEach(it => { const s = statusOf(it); c[s]++; if (s === 'soon') c.open++; });
@@ -989,7 +1088,8 @@ dl.spec .vn small { color: var(--muted); }
     const list = visibleItems();
     renderSummary(list);
     renderShareBanner();
-    renderBoard(list);
+    syncView();
+    if (st.view === 'list') renderList(list); else renderBoard(list);
     $('openCount').textContent = `（${items.filter(it => it.openEnd && !it.release && !it.status && !it.regularNew).length}件）`;
     $('startDate').value = ymd(st.viewStart);
   }
@@ -1285,6 +1385,14 @@ dl.spec .vn small { color: var(--muted); }
   $('board').addEventListener('click', e => {
     if (e.target.closest('[data-reset]')) { resetFilters(); return; }
     const t = e.target.closest('[data-open]'); if (t) openDetail(t.dataset.open);
+  });
+  $('dlist').addEventListener('click', e => {
+    if (e.target.closest('[data-reset]')) { resetFilters(); return; }
+    const t = e.target.closest('[data-open]'); if (t) openDetail(t.dataset.open);
+  });
+  document.querySelector('.viewbar').addEventListener('click', e => {
+    const b = e.target.closest('[data-view]'); if (!b || b.dataset.view === st.view) return;
+    st.view = b.dataset.view; store.set('view', st.view); render();
   });
   $('scrim').addEventListener('click', closeDetail);
   $('drawer').addEventListener('click', e => {
