@@ -1,11 +1,11 @@
-/* ホロライブ イベント＆グッズカレンダー データ（2026-12-07 更新）
+/* ホロライブ イベント＆グッズカレンダー データ（2026-12-08 更新）
  * 出典：hololive production OFFICIAL SHOP 各商品ページ／PR TIMES 各社発表ほか（各商品の source・url を参照）。
  * このファイルは scripts/build.py が data/*.json から自動で作ります。直接編集しないでください。
  */
 window.HOLO_GOODS = {
  "meta": {
   "isTest": false,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "newDays": 7,
   "genOrder": [
    "0期生",
