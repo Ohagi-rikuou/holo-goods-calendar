@@ -6,7 +6,7 @@
 - 公開ページ：https://ohagi-rikuou.github.io/holo-goods-calendar/
 - 情報の出典：hololive production OFFICIAL SHOP、各社の公式発表・公式サイトなど（各商品の出典URLはページの詳細欄に記載）。購入前に必ず元の販売ページで最新情報を確認してください。
 
-抜けている商品や誤りは、Discordサーバーのスレッドで商品ページのURLを教えてください。
+抜けている商品や誤りは、カレンダーの「情報提供」ボタンのフォームから商品ページのURLを教えてください。
 
 ## 更新のしくみ
 
