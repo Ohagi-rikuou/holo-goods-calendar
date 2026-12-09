@@ -1,11 +1,11 @@
-/* ホロライブ イベント＆グッズカレンダー データ（2026-12-08 更新）
+/* ホロライブ イベント＆グッズカレンダー データ（2026-12-09 更新）
  * 出典：hololive production OFFICIAL SHOP 各商品ページ／PR TIMES 各社発表ほか（各商品の source・url を参照）。
  * このファイルは scripts/build.py が data/*.json から自動で作ります。直接編集しないでください。
  */
 window.HOLO_GOODS = {
  "meta": {
   "isTest": false,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "newDays": 7,
   "genOrder": [
    "0期生",
@@ -1620,33 +1620,6 @@ window.HOLO_GOODS = {
    "source": "公式ショップ 商品ページ（2026-12-08 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "s_hololiveholox_live2026_firstmission_resale",
-   "title": "【再販売】　秘密結社holoX Live 2026「First MISSION」ライブグッズ",
-   "members": [
-    "ラプラス・ダークネス",
-    "博衣こより",
-    "風真いろは",
-    "鷹嶺ルイ"
-   ],
-   "category": "event",
-   "channel": "online",
-   "origin": "shop",
-   "sale": "在庫販売",
-   "start": "2026-12-01",
-   "end": "",
-   "periodText": "",
-   "ship": "在庫商品（決済確認後10営業日以内に発送）",
-   "price": "¥500〜¥4,000",
-   "shop": "hololive production OFFICIAL SHOP",
-   "url": "https://shop.hololivepro.com/products/hololiveholox_live2026_firstmission_resale",
-   "source": "公式ショップ 商品ページ（2026-12-08 確認・自動取得）",
-   "tags": [
-    "再販売"
-   ],
-   "firstSeen": "2026-12-02",
-   "regularNew": true
   },
   {
    "id": "s_hololiveholox_anniversary_2026",
