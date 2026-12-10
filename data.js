@@ -2438,7 +2438,7 @@ window.HOLO_GOODS = {
    "channel": "online",
    "origin": "shop",
    "sale": "在庫販売",
-   "start": "2026-12-01",
+   "start": "2026-12-10",
    "end": "",
    "periodText": "",
    "ship": "",
@@ -2446,14 +2446,16 @@ window.HOLO_GOODS = {
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_otonosekanade",
    "source": "公式ショップ 商品ページ（2026-12-10 確認・自動取得）",
-   "tags": [],
+   "tags": [
+    "再入荷予定"
+   ],
    "firstSeen": "2026-06-10",
    "watch": true,
-   "soldOut": true,
-   "soldOutSince": "2026-12-01",
-   "changed": "2026-12-01",
-   "changeNote": "SOLD OUT",
-   "status": "soldout"
+   "changed": "2026-12-10",
+   "changeNote": "再入荷予定",
+   "resumedAt": "2026-12-10",
+   "restockSince": "2026-12-10",
+   "status": "resumed"
   },
   {
    "id": "s_ookamimio_hololivefriendswithu_hoodieoutfit",
@@ -2465,7 +2467,7 @@ window.HOLO_GOODS = {
    "channel": "online",
    "origin": "shop",
    "sale": "在庫販売",
-   "start": "2026-12-02",
+   "start": "2026-12-10",
    "end": "",
    "periodText": "",
    "ship": "",
@@ -2478,11 +2480,11 @@ window.HOLO_GOODS = {
    ],
    "firstSeen": "2025-07-17",
    "watch": true,
-   "soldOut": true,
    "restockSince": "2026-12-02",
-   "changed": "2026-12-02",
-   "changeNote": "再入荷予定",
-   "status": "restock"
+   "changed": "2026-12-10",
+   "changeNote": "販売再開",
+   "resumedAt": "2026-12-10",
+   "status": "resumed"
   },
   {
    "id": "s_hololivefriends_poutique_food",

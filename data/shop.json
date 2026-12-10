@@ -4976,13 +4976,15 @@
   "shop": "hololive production OFFICIAL SHOP",
   "url": "https://shop.hololivepro.com/products/hololivefriendswithu_otonosekanade",
   "source": "公式ショップ 商品ページ（2026-12-10 確認・自動取得）",
-  "tags": [],
+  "tags": [
+   "再入荷予定"
+  ],
   "firstSeen": "2026-06-10",
   "watch": true,
-  "soldOut": true,
-  "soldOutSince": "2026-12-01",
-  "changed": "2026-12-01",
-  "changeNote": "SOLD OUT"
+  "changed": "2026-12-10",
+  "changeNote": "再入荷予定",
+  "resumedAt": "2026-12-10",
+  "restockSince": "2026-12-10"
  },
  {
   "id": "s_koganeiniko_hololivefriendswithu",
@@ -5753,10 +5755,10 @@
   ],
   "firstSeen": "2025-07-17",
   "watch": true,
-  "soldOut": true,
   "restockSince": "2026-12-02",
-  "changed": "2026-12-02",
-  "changeNote": "再入荷予定"
+  "changed": "2026-12-10",
+  "changeNote": "販売再開",
+  "resumedAt": "2026-12-10"
  },
  {
   "id": "s_azki_hololivefriendswithu_dress",
