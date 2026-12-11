@@ -1341,6 +1341,33 @@ window.HOLO_GOODS = {
  ],
  "items": [
   {
+   "id": "s_regloss_arlive_xrechord",
+   "title": "ReGLOSS AR LIVE \"X-ReCHORD\"",
+   "members": [
+    "一条莉々華",
+    "儒烏風亭らでん",
+    "轟はじめ",
+    "音乃瀬奏"
+   ],
+   "category": "event",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-11",
+   "end": "",
+   "periodText": "",
+   "ship": "在庫商品（決済確認後10営業日以内に発送）",
+   "price": "¥660〜¥4,620",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/regloss_arlive_xrechord",
+   "source": "公式ショップ 商品ページ（2026-12-11 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-12-11",
+   "regularNew": true
+  },
+  {
    "id": "s_ririkaraden_anniversary_3rd",
    "title": "りりらでん 活動3周年記念グッズ",
    "members": [
