@@ -1341,6 +1341,51 @@ window.HOLO_GOODS = {
  ],
  "items": [
   {
+   "id": "s_kobokanaeru_birthday_2026",
+   "title": "こぼ・かなえる 誕生日記念2026",
+   "members": [
+    "こぼ・かなえる"
+   ],
+   "category": "birthday",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "受注生産",
+   "start": "2026-12-12",
+   "end": "2027-01-18",
+   "periodText": "受注受付期間 2026/12/12 20:00 〜 2027/01/18 18:00",
+   "ship": "2027年07月中旬までに発送予定",
+   "price": "¥1,100〜¥15,400",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/kobokanaeru_birthday_2026",
+   "source": "公式ショップ 商品ページ（2026-12-12 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "s_hololivegamers_anniversary_2026",
+   "title": "hololive GAMERS Anniversary Parade -Celestial-",
+   "members": [
+    "大神ミオ",
+    "戌神ころね",
+    "猫又おかゆ",
+    "白上フブキ"
+   ],
+   "category": "unit",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "受注生産",
+   "start": "2026-12-12",
+   "end": "2027-01-18",
+   "periodText": "受注受付期間 2026/12/12 18:00 〜 2027/01/18 18:00",
+   "ship": "2027年06月中旬までに発送予定",
+   "price": "¥1,100〜¥11,880",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololivegamers_anniversary_2026",
+   "source": "公式ショップ 商品ページ（2026-12-12 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2026-12-12"
+  },
+  {
    "id": "s_regloss_arlive_xrechord",
    "title": "ReGLOSS AR LIVE \"X-ReCHORD\"",
    "members": [
@@ -2450,6 +2495,30 @@ window.HOLO_GOODS = {
     "デジタル"
    ],
    "firstSeen": "2026-10-09"
+  },
+  {
+   "id": "s_hololiveofficialcardgame_acrylicframe_vol3-4",
+   "title": "hololive OFFICIAL CARD GAME オフィシャルホロカアクリルフレーム vol.3-4",
+   "members": [],
+   "category": "hocg",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "予約販売",
+   "start": "2026-12-12",
+   "end": "",
+   "periodText": "",
+   "ship": "2026年09月中旬までに発送予定",
+   "price": "¥1,760",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_acrylicframe_vol3-4",
+   "source": "公式ショップ 商品ページ（2026-12-12 確認）",
+   "tags": [],
+   "firstSeen": "2026-08-19",
+   "soldOut": true,
+   "soldOutSince": "2026-12-12",
+   "changed": "2026-12-12",
+   "changeNote": "SOLD OUT",
+   "status": "soldout"
   },
   {
    "id": "s_hololivefriendswithu_otonosekanade",
