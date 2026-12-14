@@ -1341,6 +1341,31 @@ window.HOLO_GOODS = {
  ],
  "items": [
   {
+   "id": "s_situationhololive_yourbirthday",
+   "title": "Situation hololive -Your Birthday-",
+   "members": [
+    "ラプラス・ダークネス",
+    "儒烏風亭らでん",
+    "夏色まつり",
+    "姫森ルーナ",
+    "尾丸ポルカ"
+   ],
+   "category": "unit",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "受注生産",
+   "start": "2026-12-14",
+   "end": "2027-01-12",
+   "periodText": "受注受付期間 2026/12/14 18:00 〜 2027/01/12 18:00",
+   "ship": "2027年05月下旬までに発送予定",
+   "price": "¥550〜¥10,780",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/situationhololive_yourbirthday",
+   "source": "公式ショップ 商品ページ（2026-12-14 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2026-12-14"
+  },
+  {
    "id": "s_holodori_randombuttonbadge_sodapoplagoon",
    "title": "ホロドリ 缶バッジ ソーダポップラグーンver.",
    "members": [
@@ -2644,7 +2669,10 @@ window.HOLO_GOODS = {
    "tags": [
     "デジタル"
    ],
-   "firstSeen": "2026-10-09"
+   "firstSeen": "2026-10-09",
+   "soldOut": true,
+   "changed": "2026-12-14",
+   "changeNote": "SOLD OUT"
   },
   {
    "id": "s_hololiveofficialcardgame_acrylicframe_vol3-4",
