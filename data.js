@@ -1,11 +1,11 @@
-/* ホロライブ イベント＆グッズカレンダー データ（2026-12-13 更新）
+/* ホロライブ イベント＆グッズカレンダー データ（2026-12-14 更新）
  * 出典：hololive production OFFICIAL SHOP 各商品ページ／PR TIMES 各社発表ほか（各商品の source・url を参照）。
  * このファイルは scripts/build.py が data/*.json から自動で作ります。直接編集しないでください。
  */
 window.HOLO_GOODS = {
  "meta": {
   "isTest": false,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "newDays": 7,
   "genOrder": [
    "0期生",
@@ -7992,7 +7992,7 @@ window.HOLO_GOODS = {
   },
   {
    "id": "c_haato_yashica_keychain",
-   "title": "YASHICA Funtastic Keychain Camera 赤井はあとモデル（プレミアムバンダイ先行予約）",
+   "title": "YASHICA×ホロライブ 赤井はあと Funtastic Keychain Camera（プレミアムバンダイ先行予約）",
    "members": [
     "赤井はあと"
    ],
@@ -8003,14 +8003,16 @@ window.HOLO_GOODS = {
    "start": "2026-12-12",
    "end": "2026-12-20",
    "venues": [],
-   "price": "未確認（プレミアムバンダイの商品ページで確認）",
-   "ship": "2027年2月下旬ごろ発送予定",
-   "shop": "プレミアムバンダイ（バンダイファッション）",
+   "price": "¥6,820（税込）",
+   "ship": "2027年2月発送予定",
+   "shop": "プレミアムバンダイ（バンコレ！- BANDAI FASHION COLLECTION -）",
    "url": "https://p-bandai.jp/item/item-1000262797/",
-   "source": "ホロライブ通信 2026-12-12 記事（バンダイファッションの12/4発表をもとに）",
-   "note": "赤井はあとさんをイメージした完全オリジナル仕様のキーチェーン型デジタルカメラ。予約締切は12/20 23:00。価格はプレミアムバンダイの商品ページを読めず未確認。",
+   "source": "プレミアムバンダイ商品ページ（2026-12-14確認）、ホロライブ通信 2026-12-12 記事、インサイド 2026-12-13 記事",
+   "note": "赤井はあとさんをイメージした完全オリジナル仕様のキーチェーン型デジタルカメラ。予約締切は12/20 23:00。",
    "tags": [],
-   "firstSeen": "2026-12-13"
+   "firstSeen": "2026-12-13",
+   "changed": "2026-12-14",
+   "changeNote": "価格・正式商品名・ショップ名を追加、発送月を商品ページの表記に修正"
   },
   {
    "id": "c_watame_tower_respawn",
