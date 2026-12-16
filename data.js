@@ -2523,6 +2523,33 @@ window.HOLO_GOODS = {
    "status": "soldout"
   },
   {
+   "id": "s_hololivecloset_nakiriayame_1",
+   "title": "hololive closet 百鬼あやめ ガーリー衣装",
+   "members": [
+    "百鬼あやめ"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-16",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥1,650〜¥1,760",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololivecloset_nakiriayame_1",
+   "source": "公式ショップ 商品ページ（2026-12-16 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2023-08-31",
+   "watch": true,
+   "changed": "2026-12-16",
+   "changeNote": "SOLD OUT",
+   "soldOut": true,
+   "soldOutSince": "2026-12-16",
+   "status": "soldout"
+  },
+  {
    "id": "s_hololivecloset_hakosbaelz_1",
    "title": "hololive closet ハコス・ベールズ 私服衣装",
    "members": [

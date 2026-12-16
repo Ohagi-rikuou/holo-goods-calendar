@@ -10645,9 +10645,10 @@
   "tags": [],
   "firstSeen": "2023-08-31",
   "watch": true,
-  "changed": "2026-11-21",
-  "changeNote": "販売再開",
-  "resumedAt": "2026-11-21"
+  "changed": "2026-12-16",
+  "changeNote": "SOLD OUT",
+  "soldOut": true,
+  "soldOutSince": "2026-12-16"
  },
  {
   "id": "s_hololivecloset_akirosenthal_1",
