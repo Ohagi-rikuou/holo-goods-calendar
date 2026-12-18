@@ -1,11 +1,11 @@
-/* ホロライブ イベント＆グッズカレンダー データ（2026-12-18 更新）
+/* ホロライブ イベント＆グッズカレンダー データ（2026-12-19 更新）
  * 出典：hololive production OFFICIAL SHOP 各商品ページ／PR TIMES 各社発表ほか（各商品の source・url を参照）。
  * このファイルは scripts/build.py が data/*.json から自動で作ります。直接編集しないでください。
  */
 window.HOLO_GOODS = {
  "meta": {
   "isTest": false,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "newDays": 7,
   "genOrder": [
    "0期生",
@@ -491,6 +491,27 @@ window.HOLO_GOODS = {
    ]
   },
   {
+   "id": "天音かなた",
+   "name": "天音かなた",
+   "kana": "あまねかなた",
+   "mark": "💫",
+   "gens": [
+    "4期生",
+    "卒業生"
+   ],
+   "aliases": [
+    "Amane Kanata",
+    "かなたそ",
+    "かなたん",
+    "Kanatan",
+    "Kanataso",
+    "PP天使",
+    "PP Tenshi",
+    "あまねちゃ",
+    "Kabaya"
+   ]
+  },
+  {
    "id": "雪花ラミィ",
    "name": "雪花ラミィ",
    "kana": "ゆきはならみぃ",
@@ -827,6 +848,45 @@ window.HOLO_GOODS = {
    ]
   },
   {
+   "id": "ワトソン・アメリア",
+   "name": "ワトソン・アメリア",
+   "kana": "",
+   "mark": "🔎",
+   "gens": [
+    "Myth"
+   ],
+   "aliases": [
+    "Watson Amelia",
+    "Ame",
+    "アメ",
+    "アメちゃん",
+    "ワトちゃま",
+    "Gremlin Ame",
+    "Amelia Watson",
+    "Amelia H. Watson",
+    "Amechan"
+   ]
+  },
+  {
+   "id": "がうる・ぐら",
+   "name": "がうる・ぐら",
+   "kana": "",
+   "mark": "🔱",
+   "gens": [
+    "Myth",
+    "卒業生"
+   ],
+   "aliases": [
+    "Gawr Gura",
+    "Gura",
+    "サメちゃん",
+    "Shork",
+    "Gura Gawr",
+    "Gooruh",
+    "Samegaki"
+   ]
+  },
+  {
    "id": "IRyS",
    "name": "IRyS",
    "kana": "",
@@ -874,6 +934,41 @@ window.HOLO_GOODS = {
     "はこたろ",
     "Hakotaro",
     "Baelz Hakos"
+   ]
+  },
+  {
+   "id": "セレス・ファウナ",
+   "name": "セレス・ファウナ",
+   "kana": "",
+   "mark": "🌿",
+   "gens": [
+    "Council",
+    "Promise",
+    "卒業生"
+   ],
+   "aliases": [
+    "Ceres Fauna",
+    "FauFau",
+    "Faunananas",
+    "Fauna Ceres"
+   ]
+  },
+  {
+   "id": "七詩ムメイ",
+   "name": "七詩ムメイ",
+   "kana": "ななしむめい",
+   "mark": "🪶",
+   "gens": [
+    "Council",
+    "Promise",
+    "卒業生"
+   ],
+   "aliases": [
+    "Nanashi Mumei",
+    "MeiMei",
+    "メイメイ",
+    "Bananashi",
+    "Mumei Nanashi"
    ]
   },
   {
@@ -1227,6 +1322,198 @@ window.HOLO_GOODS = {
  ],
  "items": [
   {
+   "id": "s_hololive_randomfoilstampedbuttonbadge_newyearoutfitver",
+   "title": "ランダム箔押し缶バッジ 正月衣装ver.",
+   "members": [
+    "AZKi",
+    "IRyS",
+    "こぼ・かなえる",
+    "さくらみこ",
+    "ときのそら",
+    "アイラニ・イオフィフティーン",
+    "アキ・ローゼンタール",
+    "アユンダ・リス",
+    "アーニャ・メルフィッサ",
+    "エリザベス・ローズ・ブラッドフレイム",
+    "オーロ・クロニー",
+    "カエラ・コヴァルスキア",
+    "クレイジー・オリー",
+    "シオリ・ノヴェラ",
+    "ジジ・ムリン",
+    "セシリア・イマーグリーン",
+    "ネリッサ・レイヴンクロフト",
+    "ハコス・ベールズ",
+    "パヴォリア・レイネ",
+    "フワワ・アビスガード",
+    "ベスティア・ゼータ",
+    "ムーナ・ホシノヴァ",
+    "モココ・アビスガード",
+    "ラオーラ・パンテーラ",
+    "ラプラス・ダークネス",
+    "ロボ子さん",
+    "一伊那尓栖",
+    "不知火フレア",
+    "兎田ぺこら",
+    "博衣こより",
+    "古石ビジュー",
+    "夏色まつり",
+    "大神ミオ",
+    "大空スバル",
+    "天音かなた",
+    "姫森ルーナ",
+    "宝鐘マリン",
+    "小鳥遊キアラ",
+    "尾丸ポルカ",
+    "常闇トワ",
+    "戌神ころね",
+    "星街すいせい",
+    "桃鈴ねね",
+    "森カリオペ",
+    "猫又おかゆ",
+    "獅白ぼたん",
+    "癒月ちょこ",
+    "白上フブキ",
+    "白銀ノエル",
+    "百鬼あやめ",
+    "角巻わため",
+    "赤井はあと",
+    "雪花ラミィ",
+    "風真いろは",
+    "鷹嶺ルイ"
+   ],
+   "category": "unit",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-18",
+   "end": "",
+   "periodText": "",
+   "ship": "2026年01月中旬までに発送予定",
+   "price": "¥660",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololive_randomfoilstampedbuttonbadge_newyearoutfitver",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2026-12-19",
+   "regularNew": true
+  },
+  {
+   "id": "s_reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit",
+   "title": "ランダム箔押し缶バッジ 正月衣装ver.（ReGLOSS＋FLOW GLOW）",
+   "members": [
+    "一条莉々華",
+    "儒烏風亭らでん",
+    "水宮枢",
+    "綺々羅々ヴィヴィ",
+    "虎金妃笑虎",
+    "輪堂千速",
+    "轟はじめ",
+    "音乃瀬奏",
+    "響咲リオナ"
+   ],
+   "category": "unit",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-12-18",
+   "end": "",
+   "periodText": "",
+   "ship": "在庫商品（決済確認後10営業日以内に発送）",
+   "price": "¥660",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2026-12-19",
+   "regularNew": true
+  },
+  {
+   "id": "s_hololive_manzaivoicecollection_2026",
+   "title": "ホロライブ 聴き漫才ボイス2026",
+   "members": [
+    "ロボ子さん",
+    "一条莉々華",
+    "儒烏風亭らでん",
+    "夏色まつり",
+    "宙科そぴあ",
+    "尾丸ポルカ",
+    "水宮枢",
+    "熱千めら",
+    "百灯キョーコ",
+    "綺々羅々ヴィヴィ",
+    "虎金妃笑虎",
+    "輪堂千速",
+    "鈴鳴つづり",
+    "響咲リオナ"
+   ],
+   "category": "digital",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "期間限定販売（デジタル）",
+   "start": "2026-12-18",
+   "end": "2027-04-26",
+   "periodText": "販売期間 2026/12/18 16:30 〜 2027/04/26 18:00",
+   "ship": "デジタル商品（購入後すぐ利用可）",
+   "price": "¥1,650〜¥11,550",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololive_manzaivoicecollection_2026",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [
+    "デジタル"
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "s_ayafubumi_1stlive_hyakkaryoranayafubumi_digitalmessageboard",
+   "title": "AyaFubuMi 1st Live「百花繚乱あやふぶみ」  デジタルメッセージボード",
+   "members": [
+    "大神ミオ",
+    "白上フブキ",
+    "百鬼あやめ"
+   ],
+   "category": "event",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "期間限定販売（デジタル）",
+   "start": "2026-12-18",
+   "end": "2027-01-12",
+   "periodText": "販売期間 2026/12/18 16:00 〜 2027/01/12 18:00",
+   "ship": "購入特典は2027年02月27日18:00からダウンロード",
+   "price": "¥3,000〜¥6,000",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/ayafubumi_1stlive_hyakkaryoranayafubumi_digitalmessageboard",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [
+    "デジタル"
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "s_houshoumarine_1-7scalefigure",
+   "title": "【再販】1/7 スケールフィギュア 宝鐘マリン",
+   "members": [
+    "宝鐘マリン"
+   ],
+   "category": "other",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "受注生産",
+   "start": "2026-12-18",
+   "end": "2027-03-15",
+   "periodText": "受注受付期間 2026/12/18 12:00 〜 2027/03/15 18:00",
+   "ship": "2027年11月中旬までに発送予定",
+   "price": "¥31,800",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/houshoumarine_1-7scalefigure",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [
+    "再販売"
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
    "id": "s_rosamiasisters_asmr_sleepover",
    "title": "RosaMiA「三姉妹とお泊まり」ASMRボイス",
    "members": [
@@ -1245,7 +1532,7 @@ window.HOLO_GOODS = {
    "price": "¥2,500〜¥10,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/rosamiasisters_asmr_sleepover",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "デジタル"
    ],
@@ -1269,7 +1556,7 @@ window.HOLO_GOODS = {
    "price": "¥500〜¥10,300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/takanelui_1stlive_rebellion_secondaryorder",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-17"
   },
@@ -1290,7 +1577,7 @@ window.HOLO_GOODS = {
    "price": "¥550〜¥15,400",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/mizumiyasu_observer",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-15"
   },
@@ -1324,7 +1611,7 @@ window.HOLO_GOODS = {
    "price": "¥1,000〜¥14,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_asmr_tipsyandneedingyou",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "デジタル"
    ],
@@ -1349,7 +1636,7 @@ window.HOLO_GOODS = {
    "price": "¥300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_tipsyandneedingyou_januarycalendar",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "デジタル"
    ],
@@ -1376,7 +1663,7 @@ window.HOLO_GOODS = {
    "price": "¥550〜¥10,780",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/situationhololive_yourbirthday",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1403,7 +1690,7 @@ window.HOLO_GOODS = {
    "price": "¥550〜¥3,850",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/holodori_randombuttonbadge_sodapoplagoon",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1430,7 +1717,7 @@ window.HOLO_GOODS = {
    "price": "¥3,300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/holodori_acrylicdioramastand_sodapoplagoon",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1457,7 +1744,7 @@ window.HOLO_GOODS = {
    "price": "¥5,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/holodori_3layeredacrylicpanel_sodapoplagoon",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1484,7 +1771,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥11,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/holodori_miniholomem_acrylicstand_sodapoplagoon",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1505,7 +1792,7 @@ window.HOLO_GOODS = {
    "price": "¥1,650〜¥22,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/nakiriayame_birthday_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-14"
   },
@@ -1526,7 +1813,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥17,050",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/shiorinovella_sistershiori_sundayclearance",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-13"
   },
@@ -1547,7 +1834,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥15,400",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/kobokanaeru_birthday_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-12"
   },
@@ -1571,7 +1858,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥11,880",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivegamers_anniversary_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-12"
   },
@@ -1593,7 +1880,7 @@ window.HOLO_GOODS = {
    "price": "¥3,190〜¥25,300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/ririkaraden_anniversary_3rd",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-11"
   },
@@ -1614,7 +1901,7 @@ window.HOLO_GOODS = {
    "price": "¥8,900",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/ourokronii_nendoroid",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-10"
   },
@@ -1635,7 +1922,7 @@ window.HOLO_GOODS = {
    "price": "¥880〜¥14,630",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/kikiraravivi_christmaswithvivi",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-09"
   },
@@ -1656,7 +1943,7 @@ window.HOLO_GOODS = {
    "price": "¥2,970〜¥16,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/ookamimio_anniversary_8th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-08"
   },
@@ -1677,7 +1964,7 @@ window.HOLO_GOODS = {
    "price": "¥2,750〜¥22,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/yuzukichoco_newoutfit_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-07"
   },
@@ -1698,7 +1985,7 @@ window.HOLO_GOODS = {
    "price": "¥880〜¥16,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/anyamelfissa_newoutfit_anniversary_6th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-06"
   },
@@ -1719,7 +2006,7 @@ window.HOLO_GOODS = {
    "price": "¥1,430〜¥21,780",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/kureijiollie_anniversary_6th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-05"
   },
@@ -1778,7 +2065,7 @@ window.HOLO_GOODS = {
    "price": "¥500〜¥23,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_christmasaudiostory_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "デジタル"
    ],
@@ -1801,7 +2088,7 @@ window.HOLO_GOODS = {
    "price": "¥12,800",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/ookamimio_figma",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-04"
   },
@@ -1822,7 +2109,7 @@ window.HOLO_GOODS = {
    "price": "¥15,400",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-04"
   },
@@ -1846,7 +2133,7 @@ window.HOLO_GOODS = {
    "price": "¥9,900",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololiveholox_live2026_firstmission_bluray",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-02"
   },
@@ -1870,7 +2157,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥11,880",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololiveholox_anniversary_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-02"
   },
@@ -1891,7 +2178,7 @@ window.HOLO_GOODS = {
    "price": "¥500〜¥10,200",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hakosbaelz_1stconcert_regalia_secondaryorder",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-02"
   },
@@ -1912,7 +2199,7 @@ window.HOLO_GOODS = {
    "price": "¥1,320〜¥14,740",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/kazamairoha_anniversary_5th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-01"
   },
@@ -1933,7 +2220,7 @@ window.HOLO_GOODS = {
    "price": "¥2,200",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/juufuuteiraden_okayamacastle_collabmerch",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-12-01"
   },
@@ -1954,7 +2241,7 @@ window.HOLO_GOODS = {
    "price": "¥1,540〜¥5,060",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/otonosekanade_membershiplaunch_anniversary_3rd",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-30"
   },
@@ -1975,7 +2262,7 @@ window.HOLO_GOODS = {
    "price": "¥500〜¥11,700",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/yukihanalamy_1stlive_promessedeneige_advancedshipping",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "先行発送"
    ],
@@ -1998,7 +2285,7 @@ window.HOLO_GOODS = {
    "price": "¥3,300〜¥3,740",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/yukihanalamy_1stlive_promessedeneige_madetoorder",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-30"
   },
@@ -2019,7 +2306,7 @@ window.HOLO_GOODS = {
    "price": "¥495〜¥16,995",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hakuikoyori_anniversary_5th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-29"
   },
@@ -2040,7 +2327,7 @@ window.HOLO_GOODS = {
    "price": "¥3,850〜¥19,250",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/takanelui_anniversary_5th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-28"
   },
@@ -2061,7 +2348,7 @@ window.HOLO_GOODS = {
    "price": "¥7,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/fuwawaabyssgard_popupparade",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-28"
   },
@@ -2082,7 +2369,7 @@ window.HOLO_GOODS = {
    "price": "¥7,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/mococoabyssgard_popupparade",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-28"
   },
@@ -2103,7 +2390,7 @@ window.HOLO_GOODS = {
    "price": "¥1,650〜¥13,200",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/la-darknesss_anniversary_5th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-27"
   },
@@ -2124,7 +2411,7 @@ window.HOLO_GOODS = {
    "price": "¥550〜¥17,820",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/isakiriona_subscribers_500k",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-24"
   },
@@ -2145,7 +2432,7 @@ window.HOLO_GOODS = {
    "price": "¥990〜¥17,270",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/nerissaravencroft_birthday_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-23"
   },
@@ -2166,9 +2453,33 @@ window.HOLO_GOODS = {
    "price": "¥3,300〜¥16,500",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/irys_anniversary_5th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-21"
+  },
+  {
+   "id": "s_hololiveofficialcardgame_hbp10",
+   "title": "hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」",
+   "members": [],
+   "category": "hocg",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "予約販売",
+   "start": "2026-12-19",
+   "end": "",
+   "periodText": "",
+   "ship": "2026年12月下旬までに発送予定",
+   "price": "¥5,280",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_hbp10",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [],
+   "firstSeen": "2026-11-20",
+   "soldOut": true,
+   "soldOutSince": "2026-12-19",
+   "changed": "2026-12-19",
+   "changeNote": "SOLD OUT",
+   "status": "soldout"
   },
   {
    "id": "s_takanashikiara_ninomaeinanis_1stconcert_drawntodawn_bluray",
@@ -2188,7 +2499,7 @@ window.HOLO_GOODS = {
    "price": "¥12,100",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/takanashikiara_ninomaeinanis_1stconcert_drawntodawn_bluray",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-20"
   },
@@ -2209,7 +2520,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥13,310",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/shiranuiflare_newoutfit_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-17"
   },
@@ -2230,7 +2541,7 @@ window.HOLO_GOODS = {
    "price": "¥550〜¥15,400",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/yukihanalamy_birthday_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-16"
   },
@@ -2251,7 +2562,7 @@ window.HOLO_GOODS = {
    "price": "¥2,200〜¥22,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/azki_anniversary_8th",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-16"
   },
@@ -2272,7 +2583,7 @@ window.HOLO_GOODS = {
    "price": "¥1,100〜¥12,980",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/ceciliaimmergreen_birthday_2026",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2026-11-15"
   },
@@ -2294,7 +2605,7 @@ window.HOLO_GOODS = {
    "price": "¥300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_myfeelingsinkedonpaper_decembercalendar",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "デジタル"
    ],
@@ -2349,7 +2660,7 @@ window.HOLO_GOODS = {
    "price": "¥500〜¥28,000",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_halloween2026_sevensweetsins",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認）",
    "tags": [
     "デジタル"
    ],
@@ -2373,7 +2684,7 @@ window.HOLO_GOODS = {
    "price": "¥300",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololive_secretspace_novembercalendar",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認）",
    "tags": [
     "デジタル"
    ],
@@ -2394,7 +2705,7 @@ window.HOLO_GOODS = {
    "price": "¥1,760",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololiveofficialcardgame_acrylicframe_vol3-4",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認）",
    "tags": [],
    "firstSeen": "2026-08-19",
    "soldOut": true,
@@ -2420,7 +2731,7 @@ window.HOLO_GOODS = {
    "price": "¥2,420",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivefriends_togo_minatoaqua",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2024-08-27",
    "watch": true,
@@ -2447,7 +2758,7 @@ window.HOLO_GOODS = {
    "price": "¥2,420",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivefriends_togo_sakamatachloe",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2024-08-23",
    "watch": true,
@@ -2474,7 +2785,7 @@ window.HOLO_GOODS = {
    "price": "¥3,740",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivefriendswithu_kureijiollie",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2024-04-25",
    "watch": true,
@@ -2501,7 +2812,7 @@ window.HOLO_GOODS = {
    "price": "¥1,650〜¥1,760",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivecloset_nakiriayame_1",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [],
    "firstSeen": "2023-08-31",
    "watch": true,
@@ -2510,6 +2821,50 @@ window.HOLO_GOODS = {
    "soldOut": true,
    "soldOutSince": "2026-12-16",
    "status": "soldout"
+  },
+  {
+   "id": "s_holoemblem_hololiveen_pinbadge",
+   "title": "ホロライブEnglish ホロエンブレム ピンバッジ",
+   "members": [
+    "IRyS",
+    "がうる・ぐら",
+    "オーロ・クロニー",
+    "シオリ・ノヴェラ",
+    "セレス・ファウナ",
+    "ネリッサ・レイヴンクロフト",
+    "ハコス・ベールズ",
+    "フワワ・アビスガード",
+    "モココ・アビスガード",
+    "ワトソン・アメリア",
+    "一伊那尓栖",
+    "七詩ムメイ",
+    "古石ビジュー",
+    "小鳥遊キアラ",
+    "森カリオペ"
+   ],
+   "category": "unit",
+   "channel": "online",
+   "origin": "shop",
+   "sale": "在庫販売",
+   "start": "2026-11-21",
+   "end": "",
+   "periodText": "",
+   "ship": "",
+   "price": "¥1,100",
+   "shop": "hololive production OFFICIAL SHOP",
+   "url": "https://shop.hololivepro.com/products/holoemblem_hololiveen_pinbadge",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
+   "tags": [
+    "再入荷予定"
+   ],
+   "firstSeen": "2024-03-26",
+   "watch": true,
+   "restockSince": "2026-11-21",
+   "soldOut": true,
+   "soldOutSince": "2026-12-19",
+   "changed": "2026-12-19",
+   "changeNote": "SOLD OUT",
+   "status": "restock"
   },
   {
    "id": "s_hololivecloset_hakosbaelz_1",
@@ -2528,7 +2883,7 @@ window.HOLO_GOODS = {
    "price": "¥1,650〜¥1,760",
    "shop": "hololive production OFFICIAL SHOP",
    "url": "https://shop.hololivepro.com/products/hololivecloset_hakosbaelz_1",
-   "source": "公式ショップ 商品ページ（2026-12-18 確認・自動取得）",
+   "source": "公式ショップ 商品ページ（2026-12-19 確認・自動取得）",
    "tags": [
     "再入荷予定"
    ],
