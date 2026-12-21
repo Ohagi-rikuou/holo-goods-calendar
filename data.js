@@ -8260,6 +8260,41 @@ window.HOLO_GOODS = {
    "note": "全6種、パイロットスーツ姿のラバーマスコット（こより：SEED、フブキ：00、マリン：クロスボーン、千速：UC、すいせい・みこ：逆襲のシャア）、ボールチェーンつき。発売日は「12月第3週より順次」までしか発表がなく、具体的な日にちは未発表。発売時期は地域・店舗によって異なる場合あり。",
    "tags": [],
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "k_ichiban_fairytale",
+   "title": "一番くじ ホロライブ ～Fairy tale Style～",
+   "members": [
+    "AZKi",
+    "兎田ぺこら",
+    "ラプラス・ダークネス",
+    "風真いろは"
+   ],
+   "category": "kuji",
+   "channel": "both",
+   "origin": "licensed",
+   "release": true,
+   "sale": "くじ（なくなり次第終了）",
+   "start": "2027-01-09",
+   "end": "",
+   "startLabel": "1/9より順次発売",
+   "venues": [
+    {
+     "pref": "全国各地",
+     "place": "ローソン・ミニストップ・書店・ホビーショップ・一番くじ公式ショップ ほか",
+     "date": "1/9〜"
+    }
+   ],
+   "price": "1回 ¥890（税込）",
+   "ship": "",
+   "shop": "BANDAI SPIRITS（一番くじ・一番くじONLINE）",
+   "url": "https://1kuji.com/products/hololive-fs",
+   "source": "一番くじ公式 商品ページ／HOBBY Watch 2026-12-18 記事（2026-12-22 確認）",
+   "note": "一番くじONLINEは2027/1/13 17:00から販売。店舗により発売時期が異なる場合あり。",
+   "tags": [
+    "くじ"
+   ],
+   "firstSeen": "2026-12-22"
   }
  ]
 };
