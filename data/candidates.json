@@ -1,10 +1,22 @@
 [
  {
   "firstSeen": "2026-12-22",
+  "source": "ホロライブ公式サイト 英語版ニュース（海外の展開）",
+  "title": "Cecilia Immergreen of hololive -Justice- x Wohlgemuth-Schnürr Winery Release Limited-Edition Wine",
+  "url": "https://hololive.hololivepro.com/en/news/20261222-01-251/",
+  "date": "2026-12-22"
+ },
+ {
+  "firstSeen": "2026-12-22",
   "source": "コラボカフェ（ホロライブの記事一覧）",
   "title": "ホロライブ 一番くじ Fairy tale Style 1月9日発売!",
   "url": "https://collabo-cafe.com/events/collabo/hololive-kuji-ichiban-fairy-tale-style-2027/",
-  "date": "2026-12-21"
+  "date": "2026-12-21",
+  "similar": {
+   "id": "k_ichiban_fairytale",
+   "title": "一番くじ ホロライブ ～Fairy tale Style～",
+   "score": 0.86
+  }
  },
  {
   "firstSeen": "2026-12-22",
@@ -28,7 +40,7 @@
  {
   "firstSeen": "2026-12-22",
   "source": "PR TIMES（キーワード：ホロライブ）",
-  "title": "『ホロライブプロダクション』より、ホロライブ -Promise-「オーロ・クロニー」がねんどろいどで… 12時間前",
+  "title": "『ホロライブプロダクション』より、ホロライブ -Promise-「オーロ・クロニー」がねんどろいどで… 16時間前",
   "url": "https://prtimes.jp/main/html/rd/p/000004070.000025615.html",
   "date": "",
   "similar": {
