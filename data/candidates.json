@@ -1,5 +1,24 @@
 [
  {
+  "firstSeen": "2026-12-24",
+  "source": "コラボカフェ（ホロライブの記事一覧）",
+  "title": "東急電鉄 × ホロライブ 1月4日よりボイスラリー&POP UP 開催!",
+  "url": "https://collabo-cafe.com/events/collabo/tokyu-railways-hololive-voice-rally-popup-2027/",
+  "date": "2026-12-23"
+ },
+ {
+  "firstSeen": "2026-12-24",
+  "source": "コラボカフェ（ホロライブの記事一覧）",
+  "title": "博衣こより 1stライブをみるハコで1月23日よりカラオケ配信!",
+  "url": "https://collabo-cafe.com/events/collabo/hololive-hakui-koyori-shop-tieup-joysound-miruhaco-2027/",
+  "date": "2026-12-23",
+  "similar": {
+   "id": "s_hakuikoyori_anniversary_5th",
+   "title": "博衣こより 活動5周年記念",
+   "score": 0.5
+  }
+ },
+ {
   "firstSeen": "2026-12-23",
   "source": "ホロライビュアーズ",
   "title": "【推し活ガイド】博衣こよりとは？プロフィール・経歴年表・人気動画・1stソロライブまとめ【holoX】",
@@ -14,7 +33,7 @@
  {
   "firstSeen": "2026-12-23",
   "source": "PR TIMES（キーワード：ホロライブ）",
-  "title": "ホロライブ所属VTuber・博衣こよりさんが主演＆監修を務める、ゲーム『コヨリニウム』が2027年3… 42分前",
+  "title": "ホロライブ所属VTuber・博衣こよりさんが主演＆監修を務める、ゲーム『コヨリニウム』が2027年3… 19時間前",
   "url": "https://prtimes.jp/main/html/rd/p/000009405.000016756.html",
   "date": "",
   "similar": {
