@@ -4,7 +4,12 @@
   "source": "コラボカフェ（ホロライブの記事一覧）",
   "title": "東急電鉄 × ホロライブ 1月4日よりボイスラリー&POP UP 開催!",
   "url": "https://collabo-cafe.com/events/collabo/tokyu-railways-hololive-voice-rally-popup-2027/",
-  "date": "2026-12-23"
+  "date": "2026-12-23",
+  "similar": {
+   "id": "ev_tokyu_voice_rally",
+   "title": "東急電鉄 × ホロライブ「ホロライブデジタルボイスラリー」＆POP UP SHOP",
+   "score": 0.67
+  }
  },
  {
   "firstSeen": "2026-12-24",
@@ -33,7 +38,7 @@
  {
   "firstSeen": "2026-12-23",
   "source": "PR TIMES（キーワード：ホロライブ）",
-  "title": "ホロライブ所属VTuber・博衣こよりさんが主演＆監修を務める、ゲーム『コヨリニウム』が2027年3… 19時間前",
+  "title": "ホロライブ所属VTuber・博衣こよりさんが主演＆監修を務める、ゲーム『コヨリニウム』が2027年3… 2026年12月23日 10時01分",
   "url": "https://prtimes.jp/main/html/rd/p/000009405.000016756.html",
   "date": "",
   "similar": {
@@ -41,13 +46,6 @@
    "title": "博衣こより 活動5周年記念",
    "score": 0.5
   }
- },
- {
-  "firstSeen": "2026-12-22",
-  "source": "ホロライブ公式サイト 英語版ニュース（海外の展開）",
-  "title": "Cecilia Immergreen of hololive -Justice- x Wohlgemuth-Schnürr Winery Release Limited-Edition Wine",
-  "url": "https://hololive.hololivepro.com/en/news/20261222-01-251/",
-  "date": "2026-12-22"
  },
  {
   "firstSeen": "2026-12-22",
