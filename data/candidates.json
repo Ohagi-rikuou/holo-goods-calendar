@@ -1,10 +1,29 @@
 [
  {
   "firstSeen": "2027-01-02",
+  "source": "コラボカフェ（ホロライブの記事一覧）",
+  "title": "星街すいせい × 六文字屋 西陣織テキスタイルアート 1月1日より受注開始!",
+  "url": "https://collabo-cafe.com/events/collabo/hoshimachi-suisei-rokumonjiya-nishijinori-textile-art-2027/",
+  "date": "2027-01-02"
+ },
+ {
+  "firstSeen": "2027-01-02",
   "source": "インサイド",
   "title": "「ホロライブ」”墨絵”風ビジュアルがクール！ときのそら、雪花ラミィらタレント9名のビッグアクスタ/扇子など新作グッズが展開",
   "url": "https://www.inside-games.jp/article/2027/01/01/193592.html",
   "date": "2027-01-01T01:00:02Z"
+ },
+ {
+  "firstSeen": "2027-01-02",
+  "source": "インサイド",
+  "title": "「ホロライブ」新作一番くじが豪華！AZKi、兎田ぺこら、ラプラス・ダークネス、風真いろはが“RPG衣装”でフィギュア化",
+  "url": "https://www.inside-games.jp/article/2027/01/02/193624.html",
+  "date": "2027-01-01T23:20:02Z",
+  "similar": {
+   "id": "s_la-darknesss_anniversary_5th",
+   "title": "ラプラス・ダークネス 活動5周年記念",
+   "score": 0.64
+  }
  },
  {
   "firstSeen": "2027-01-02",
